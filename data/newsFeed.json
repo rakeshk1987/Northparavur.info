@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:42:52.921237+00:00",
+  "updatedAt": "2026-12-08T17:58:22.398650+00:00",
   "areas": [
     "North Paravur",
     "Paravur",
@@ -29,10 +29,20 @@
   "count": 36,
   "items": [
     {
+      "title": "അഴീക്കോട് - മുനമ്പം പാലം നിർമാണത്തിന് ദൃക്‌സാക്ഷിയായ മുസിരിസ് ജങ്കാർ അനാഥമായി | അഴീക്കോട്-മുനമ്പം പാലം നിർമാണം പുരോഗമിക്കെ മുസിരിസ് ജങ്കാർ അനാഥാവസ്ഥയിൽ",
+      "source": "Mathrubhumi",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVmRLcFVTcU1OcVRKRFl3TEZ1bEYxekVCVlk1S0ItMFpNaXpwZkJKaklSOWl6NEx4LVpqbVZ4eEttLUJLaDdHRGFPYmxIYmpTWmlmWG9OVnpmYTFIYUFzZ0lGeldSd0stbXgxeE5TWElkbGUxWlNZRWpmckJYM2VkWWJ6cHJ5S3Q3WGU1cjFmaVJpWG5OTTJadEMyOVlVYVVTcGhSWjdXX3Qzak9RVW00M2UyVDd2ZllBSmfSAb8BQVVfeXFMTUR5Vy02aWxwNjR6S3lNYWxsUGQ1cUhBR21zVW1pOEFZX1BoR29BVjdzWlBsS0NqYUx1WDExNm9YY0RqRzROVWpCZUxoS3NXY204VXpPdC1aNXBHYTlSLTFjS1IxcFlWRThaYUd2QkZYNWJIMGcwNExvemg3TGhmYjlkM2xlY2RJdHBxeHd0TUt3eHVkd0FHNUFQcXZwdG4wQ3dwQnplV0laVUdzVU9QRjFocExhamM4QXpuQ3dhbzA?oc=5",
+      "published": "2026-12-08T11:46:53+00:00",
+      "dateLabel": "08 Dec 2026",
+      "lang": "ml",
+      "area": "Muziris",
+      "thumb": ""
+    },
+    {
       "title": "ഇഴഞ്ഞ് ഇടപ്പള്ളി–മൂത്തകുന്നം ദേശീയപാത നിർമാണം",
       "source": "Deshabhimani",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVk96bmk3Yk5qcDhhdXoxZ2Y3T2NBVW43UUJsWjdrSldkcVZpV0NQX3JqWDJQeU9IODY3SWZockpyNUZKZ3lBdEZ5UXRaNzRSTzJkdE11amVpZ1ZPaEZWem9DWWNXZTlhdXZzM0xOYmxWMkFSN2NKRmRmOEk1ZnVSZnhiNUtrZ2xqeGFR?oc=5",
-      "published": "2026-12-07T21:17:13+00:00",
+      "published": "2026-12-07T21:17:32+00:00",
       "dateLabel": "07 Dec 2026",
       "lang": "ml",
       "area": "Moothakunnam",
@@ -46,16 +56,6 @@
       "dateLabel": "06 Dec 2026",
       "lang": "en",
       "area": "Eloor",
-      "thumb": ""
-    },
-    {
-      "title": "ചെറായി ആനയൂട്ട് കൂപ്പൺ ഉദ്ഘാടനം - LOCAL - ERNAKULAM",
-      "source": "Kerala Kaumudi",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3ZNS19raVhuT0NGazNQSllFel8wWXowRVoxRE5HQnJDSVBZeUNoU3Z4d25XVlJyazF6eVVDUmV0d3VvN3JON3dIVlJfNTIzeDczS1gtOGdWdFd6aGhuNkxGbmhSTlFEWUVfUktrcWZXU0ZNanJVSmNJTjZHTFhrMi1LczM3YjNpYW1tZg?oc=5",
-      "published": "2026-12-05T08:39:45+00:00",
-      "dateLabel": "05 Dec 2026",
-      "lang": "ml",
-      "area": "Cherai",
       "thumb": ""
     },
     {
@@ -106,16 +106,6 @@
       "dateLabel": "01 Dec 2026",
       "lang": "ml",
       "area": "Munambam",
-      "thumb": ""
-    },
-    {
-      "title": "മഴയിൽ ചെങ്കല്ല് കുത്തിയൊലിച്ചെത്തി ചിറ്റാറ്റുകര അടിപ്പാതയിൽ ഗതാഗതം തടസ്സപ്പെട്ടു",
-      "source": "Mathrubhumi",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRndlNmdZdjZfRmZnYlk5dWdjWFVDNmNOb1hXR0VHSVd0aW91ZmloZlZ4N3FDZU9GQktxdlhFTldBV0FVX2hRY2VsRDQwb3NwNC1aS0hHaGZYQktKR3lWVlZ3TmJQT0dvb2REQUt6Um52WkxBZFJWSzBscm8wOXpvUXRfZWJaOTh4N0VYRGs5WmxDMmRSSEtsZ19ocHE2TjRTMUJMMHhxQ2V0TTlCNDdrMNIBtgFBVV95cUxQOERfX0RwOEVGRms4ZEJGU1ZHMUlEV2JuNnFTQ2dNRldTYTVkdFBsSENRZWYwa1V0VXlJdGlpNjZDZF8wMExGQUFMRVdKa1B3cTlheDFwRUhqUzV6SjR2ZTVrNk92Rld0MHBhTTh4S2JJSy1TTHNiczNxQzlzckJWVXJmWTlIMVRoTjVrTUU3V2I5TGxIaUxKWTVoMUxHSnVfUnBSc2NfS1pabDlpYV9DQWRfbFRGUQ?oc=5",
-      "published": "2026-11-29T14:16:56+00:00",
-      "dateLabel": "29 Nov 2026",
-      "lang": "ml",
-      "area": "Chittattukara",
       "thumb": ""
     },
     {
@@ -269,6 +259,16 @@
       "thumb": ""
     },
     {
+      "title": "മൂന്നാമത് മുസിരിസ് പൈതൃകയാത്ര ഇത്തവണ ആലുവയിൽ നിന്ന്; നവംബർ 13, 14 തീയതികളിലാണ് യാത്ര",
+      "source": "Manorama Online",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTU9YcV85ZEVPOUdOQ3I5dnpvNHpqcGx5QnJoTkFZRlE2eS1raERxZ282WVlVYUdOdEhmWFlfU0owVmd6d012ZXVSVUNTZ3NnTTlNSUV5c0xWX210MVY1WWtSMDJTYklVd1NRWXh2VzRtTk11eUdRUFVOcWNEblZtUm5XbWdvYUpDWVp3?oc=5",
+      "published": "2026-11-01T07:00:00+00:00",
+      "dateLabel": "01 Nov 2026",
+      "lang": "ml",
+      "area": "Muziris",
+      "thumb": ""
+    },
+    {
       "title": "Kerala HC to consider plea against Waqf Board’s composition and listing of 404-acre Munambam property on UMEED portal",
       "source": "The South First",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTFkzdmtlalB2TjVEanlDdW5xcUREMUUzRzZwZWtrNjFIRk5lVFJfVXBrSWw4S0JkNVZ1blBJMzk2ZmgwRlVPd04zaFdFUmxqMTFYUTF4b01DVzFVbmJQR0lHVEozYThtcDlxX0pQSDB6aUM2OU1HQUd2S3FRaGhkUnZ4TUprMXM3RHNFWTZwY3RxTmZRdXYzNjRjaXIyY21DcGlRb2ZycDJqNGl0cWl4UGFRTlN4ZFBxY0RyNnpna05pdTlWcExFQ3JqR0VYZDJGMGpkQW91VHlJbmNHU1FwN2lrSzF0dw?oc=5",
@@ -394,7 +394,7 @@
       "title": "ഇഴഞ്ഞ് ഇടപ്പള്ളി–മൂത്തകുന്നം ദേശീയപാത നിർമാണം",
       "source": "Deshabhimani",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVk96bmk3Yk5qcDhhdXoxZ2Y3T2NBVW43UUJsWjdrSldkcVZpV0NQX3JqWDJQeU9IODY3SWZockpyNUZKZ3lBdEZ5UXRaNzRSTzJkdE11amVpZ1ZPaEZWem9DWWNXZTlhdXZzM0xOYmxWMkFSN2NKRmRmOEk1ZnVSZnhiNUtrZ2xqeGFR?oc=5",
-      "published": "2026-12-07T21:17:13+00:00",
+      "published": "2026-12-07T21:17:32+00:00",
       "dateLabel": "07 Dec 2026",
       "lang": "ml",
       "area": "Moothakunnam",
@@ -408,6 +408,16 @@
       "dateLabel": "04 Dec 2026",
       "lang": "ml",
       "area": "North Paravur",
+      "thumb": ""
+    },
+    {
+      "title": "ദേശീയപാത 66-ൽ, നിർമാണജോലികൾ നടക്കുന്ന ഭാഗത്ത് അപകടം പതിവാകുന്നു",
+      "source": "Mathrubhumi",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmkyTDZrSlhHNFBKeHhuVzZpSzg4QzdHdV9qRFcxWjY0d3R1YWRRRk5saG1OMmxBTTNkcEtyMXVsdEZUVTJrUl84b2ZEQ1o2eWRJZ0dXMmtmY2pnVUw4SE5aLVhCM0YwQWJHT2dKN0FwU2J3SDhjZW5JdVBUeE9CeXNoWjJCTkpXODdoSDZZRHRLdGZveDIyZDh3aGpnbUk0WnfSAacBQVVfeXFMUExVTHhrakE4Nk1FY0RqQWZCb3hnVG5PZU9hVVRwQzBObFM4dFd0cTNqY1NBS25LdmtKanc5ajhaNXVQdU5DUGVLdDVoTTJLY0cySEZzMjNQaGVJLTFrN01FbnRHVE1yQllYbS1XUWZ0ZFp4cUxFSDRaOTlCem42MmZad1kyWVREUzZKQ2RrYTV4UEZjcXJmMVlySTEySHV4bHhhY3Z2OW8?oc=5",
+      "published": "2026-12-02T17:02:38+00:00",
+      "dateLabel": "02 Dec 2026",
+      "lang": "ml",
+      "area": "NH-66 Corridor",
       "thumb": ""
     },
     {
@@ -451,21 +461,21 @@
       "thumb": ""
     },
     {
+      "title": "ഇടപ്പള്ളി-വൈറ്റില-അരൂർ എലിവേറ്റഡ് ഹൈവേ; ഡി.പി.ആർ. പഠനം പുനരാരംഭിക്കും",
+      "source": "Mathrubhumi",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QeDF0VmVEUjZsUGc5Tjgxb2g3T0VaRGdtRTBHaS02dGh6U0o5UjR2SXZ6YzczM1JqUlZTM2JDLXhvb2FwdHFrYkhRYjRQUjlVSzhtc2liTFd2Y3J5NTAxOU5vdDgwdjRGSHpiWFBXdWlBT3dDOWZtdktWZ9IBgAFBVV95cUxQZ2V5WjYwQjZJT1pRaVdrTDZvUEtlN2xPY0VoT0J6eU9ta211TjBNVnRDaTI0OUhVcFE5dXlJNXExbFpyY1d6dEI0LTN6X3lhTGlDcEhMNm13aWNCNTFsaTJpTFNGaGNOSERqVlRGQWZZazZ5UkpDS0JsdHA4UXFzTA?oc=5",
+      "published": "2026-11-04T08:00:00+00:00",
+      "dateLabel": "04 Nov 2026",
+      "lang": "ml",
+      "area": "NH-66 Corridor",
+      "thumb": ""
+    },
+    {
       "title": "ദേശീയപാത 66: ഇടപ്പള്ളി - മൂത്തകുന്നം ആറുവരിപ്പാത 2027ൽ പൂർത്തിയാകും, നിർമാണം 75 ശതമാനം പൂർത്തിയായി, പ്രീഫാബ് സംവിധാനം ഉപയോഗിക്കും",
       "source": "Samayam Malayalam",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNN1RZa2NxN1BZV2U1blJDdEVZQnJKT3EzZ19TMEE1a0drX05Qa3JBUDJBY3RzNVlTV09lMUNoV3pMOEFYQm42UGUzVlNnVHg5OTY4U1VubkphVFdtUmpRc2ZRRVV3OFNDZjhPMlRUanZ3NHc4eXVpRnB0SFRRdXNmUEdlZV9WRGUtWm1la05FWUlxOTl0NmZsdFB6OW1oZnV6TTR2TkZFMnhvNVdCS3ZKS01vSW82R1dpLXp3OWVWVzRiOXQ2aDhaZGJHQUk2VG02bkdsS3JDV2pvYlVEdWJ6RWFUaDlFczJPdlkxOFotOF9DVGU5RVlBNjctSGtLMVFHRlJF0gGIAkFVX3lxTFBSb3FKcEEwN0d3S25uSTZjNEFmazJnUnc0M2VSNnVqcG5OUW4xY0l5M3ZuamNDZDFQazV4UXEzYUotV3JITzVCVlRHUjJkMkFsWTR3dnktNlhOaGktZjdRTV9md2NrTzNSalYzSndkRURMM1Z3SHEzMF90WHRFWXBjUndYanNWS2d5ZGJ1SlhSbUhjZmZoUng3aFRSbzZ5RU1TaF9XcjhSbWdoekVZYzJwSzRYTWdSNUg3TkpkWVlsdVN5ME9DUkUzSDgzRnFoaU9qMjc4NjBqYWlOWjFVdE5WakVRTGlsMHpqbDdRT2JmOGk4TmpjVzVodDJyTlozZzVDTGJoN3dDZA?oc=5",
       "published": "2026-10-28T07:00:00+00:00",
       "dateLabel": "28 Oct 2026",
-      "lang": "ml",
-      "area": "Moothakunnam",
-      "thumb": ""
-    },
-    {
-      "title": "ഇടപ്പള്ളി – മൂത്തകുന്നം റീച്ച് ദേശീയപാത– 66: നിർമാണം തുടങ്ങിയിട്ട് 4 വർഷം, ഇതുവരെ ക്വാറി ലഭ്യമായില്ല | NH 66 Edappally Moothakunnam construction | National Highway 66 Kerala update",
-      "source": "Manorama Online",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdmVid1VZMVJOZGdvMFJwaFN5eWg1MTRsc2ZyOHFlWHlGdUF2STYwQjR4Y1REX3E5bkx3aUdFemVxMnhlV05SUFhJUHM1NkVNdHlZenJhbmNpMkNCR29melRzX041TzdBU0p0a1dla2Q4eVhKYkEzc3dNc2pBNnNYQ3N5OTFlZDdZMXFmU25MQm1yZGNrcHJxMU5ESl9LdzhYSU0wYXBIUlV6dTVzbU1YckthR2ZBUFd5SFE?oc=5",
-      "published": "2026-10-26T07:00:00+00:00",
-      "dateLabel": "26 Oct 2026",
       "lang": "ml",
       "area": "Moothakunnam",
       "thumb": ""
@@ -496,16 +506,6 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oaXNkSVI3VTFsMzcyUm9BY2V6NEF6WjEwRWwwaTYxUnpSYVF5czgzeFRROTdXbjBkdnJUdXB3R2VkS1BhLTY2ZnA3YjVodWsxcjZCQlduOUlFcFNGOWxFT0ZaR2FhYTkzdTM5Sg?oc=5",
       "published": "2026-10-24T07:00:00+00:00",
       "dateLabel": "24 Oct 2026",
-      "lang": "ml",
-      "area": "NH-66 Corridor",
-      "thumb": ""
-    },
-    {
-      "title": "പാലങ്ങളും റോഡുകളും അപൂർണ്ണം; ദേശീയപാത 66 നാട്ടികയിൽ നാളെ മുതൽ ടോൾ പിരിവ്",
-      "source": "Samakalika Malayalam",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZGFvdkVSdmRTUWVuNjNmVFdmQXhLdkxadEhJMkhwMmtZdHkxeUZrZXJMbTREVmw0Uk8ta0U5N2lnMXlHeVpmc2lZVnRhWTZBNkxXYzFPaTJ6V3phY0xSVER5Y2NYOGk0R0h0dGs1QllSWUE3ZkZPN1R0cVJRN1c1SUp4T0NYdjdjM0MteWE1c0tiRDlSS1gyYnlNZHZoTFRLZHdzNmw4NFFjNkFVYVpFMTY4ek9wUmRuUjViX3Z1YkFvRFBDbGFSWUZpZ1NNZlJSNXlIRExUc0FUQdIB5wFBVV95cUxQWlRCNnAzUDRkaUlSSnRpRHY5WFp0Q3hiTkJfN3RkS2pwa2hmNS05R2NVTklzVDRjb3RpMXhCdGQwSmNjdjJ5dDRvWkhoWEpaU205ZVJQZFNKYmozcFBJOVV6SWs3bFJfVU1tVnNGbnZvcjJvT21sWF9BV2JkMndtaVlBb1JnZnUxdElqRGVRNWdCd3dvNFg3VklCZC1kUU9SOG4wSUktYzVEeV8ySmZUMHh4M2JuZWpNdVIwVEZVZWNDZm1XeTQ0dWRkRDJpRXNqek9DQ2x3cWQxMWE1TzRNRmxwLUp5VkE?oc=5",
-      "published": "2026-10-07T07:00:00+00:00",
-      "dateLabel": "07 Oct 2026",
       "lang": "ml",
       "area": "NH-66 Corridor",
       "thumb": ""
@@ -613,6 +613,16 @@
       "thumb": ""
     },
     {
+      "title": "Rupture, repair, and reimagining the world at Kochi-Muziris Biennale",
+      "source": "The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORGxTRmVrR0ZRWFJ2bFoycUdFZ3hHdXRVVTFDcHNycnNwb3FzRVNBNHVrWERDMkd3Mll0RWxZSDBfV1JCXzYwSGNOclNHaDUwYk1YQUo1bDBzZEp6YlJZMWd6SVFyZHlzSFEwSUZhV3A0SWVMRkpreTc5VmVhZHFDai1YSXRGYnhSMWZPTnhvUmhNZjJBeHd0VFo5VkQyVm92VEdqejRPSmE4ZGxPYTJjdV94RmVNOS12VEJEMUgyVHHSAccBQVVfeXFMT0hiY0FTcVZ0OFBqQjlZTTJlLVBrVDhtTGFKVkpKME5pVUR2emozeFVxRE5hV3FDTjRnRm14bjJkZkp0cXNnTFp4Sm5PUHFjODZMbjRLVHZEV1Y2bUVweUtuV1BIV0hHMXh1V1AtSEI0RTlncEVzOHptNFFDRTdSUE9iS3JfRUtpNXJWNm5EVHViMlJBdFp1a1N4S0QwSDZUTHBtZTRwLW9uWXNCS2NOdXZmZ1BnbWotZTlsYVJZSm5rREhzbE04RQ?oc=5",
+      "published": "2025-12-27T08:00:00+00:00",
+      "dateLabel": "27 Dec 2025",
+      "lang": "en",
+      "area": "Muziris",
+      "thumb": ""
+    },
+    {
       "title": "India’s Longest Art Festival Returns: All About Kochi-Muziris Biennale 2026",
       "source": "Free Press Journal",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObTNuT1JIT3lOWV9LLVJ1VU93NEwyX2VQV2ZzVERJTks4NVlnWVJGXzRQVm94clVBS2Jxb0I1dzBSY0pDQXpFano5OGZkM0FVTTN0Rk02T1lrbjBldXdiQWVLSk9tSUctbFViUGt3dldPSGtZQkRHc3p1N29QaFI1ajgtTWY2aFVaYzE2MnBFU1pta3kxNGU2RFpMbDQzM3FnVFN0bzVGWlJ3NS05UldZY2owSDM0UdIBuwFBVV95cUxQbnVwbmM4ZzNzR3oyN3hPVm9lS1hlenJyMkFsTFRjSDlEWnpndzVKS05ETUMzUUhEWjhtVWhwU3E3LTJzU2VKLV9PczlqeHEtdktpMHRnR2dOR1lPdVE5SUcwSFpNN2tkU0lKdXVIeXZnYVVpb2dLcWljcGluT043LXkwWjUtN3NkZVh3QzhQNUdKajYyM0ZfOEcwek5GUVN6UUNwRS0yUWZDQVlSNkk0U0dLMGNYOGxmVWx3?oc=5",
@@ -643,6 +653,16 @@
       "thumb": ""
     },
     {
+      "title": "ഉത്സവം തിടമ്പേറ്റി; പൂരം പുരുഷാരമാക്കി ചെറായി",
+      "source": "Manorama Online",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTFByR2JfUkYtQVd6cXVwaE4waGM5SlRxTXBBZlJNWlVoTmZnclNLSlR1a0RIay1rVlVWWnNoWWhUUXAxQjdqRHExeWVEVVpOMzd0YXdpei1HQkNyUkYzMkExTVlBSXZYd3piZmFkWS1QQ0toelYwMThaRW1VQWpsUHJQbmdid0Y0aXREUV9VZEFtSkpReWJwSGtR?oc=5",
+      "published": "2025-02-13T08:00:00+00:00",
+      "dateLabel": "13 Feb 2025",
+      "lang": "ml",
+      "area": "Cherai",
+      "thumb": ""
+    },
+    {
       "title": "ചെറായി ഉത്സവം 4ന്‌ തുടങ്ങും; ദർശനം മേൽവസ്ത്രം ധരിച്ച്‌",
       "source": "Deshabhimani",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJeFl4Z3JTTTNwSHJqdm9xUmNJQ1VHNGRMbzNSNU0zeVRDRTZIWTlMSzVhSmlJSm1IZTdjWVdTd1g0b01jVm1iYUJDdlpDTjBoMW5UM2E5RUcwV29aRUx2Qndyc1Nod3RpS3pTZTQwbDhiS1prVXBuTU1Dcw?oc=5",
@@ -650,26 +670,6 @@
       "dateLabel": "01 Feb 2025",
       "lang": "ml",
       "area": "Cherai",
-      "thumb": ""
-    },
-    {
-      "title": "Three of a family hacked to death in Kerala's Chendamangalam",
-      "source": "The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMmZzb01kV0xQVVFuM0x0blVZX291QWFGeFhjLWt4Sngxd0dJMnk2UFRUNHZIQnBkbzVkN2VyeHdrU29pMXlCQXVac3NDODhxVEY5LWZabmVSY3doUDNWaEIzVDJuNElOdkcwalZZeTZ0eWQ4d2lFMWpSUlRTcGVvakRmRFZ6dE8tak14MmpGNW5BY2NJckZsSk9kbXdzdlZsMVExZnFVVkhVZ05UNVBycXEtUUZnT1Bs0gHGAUFVX3lxTE8yOHZSUFZDQkNSNG43ZWF4d1J4bnpNM203U2x6NXpqNklVb2FDMFlSYWcwWVBwUldzNmdOVzQzWFlxVG9oZTJBVkI0Yk5vbG96UktHNlNfb25VVUktQnhmeXQ1TU5qOXMyeW5HS0RKYzNDQW1ZNE1sQmJWOU5zWmhfTk9aMEY3WVgxSWxrZ0pFQXBwLTVfYTBicTBFM3lDVlJQR2pEbVpZOVhQOHlpQ1ZlWDIwNThKSFhDSFo2cEc1VVZ4LVoxUQ?oc=5",
-      "published": "2025-01-17T08:00:00+00:00",
-      "dateLabel": "17 Jan 2025",
-      "lang": "en",
-      "area": "Chendamangalam",
-      "thumb": ""
-    },
-    {
-      "title": "അമ്പലപ്പുഴ, ആലങ്ങാട് സംഘങ്ങൾ എത്തി; പ്രസിദ്ധമായ എരുമേലി പേട്ടതുള്ളൽ നാളെ; മകരവിളക്കിന് നാല് നാൾ",
-      "source": "Samayam Malayalam",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcnIzYzY2RHBDSzE2dzNhQ2QzSlJOUWNyU21SZ2todzMzVEZhT2ZmVlhoX3BValhURzFKWlZJZFN5NlhOZGVSWE5tenotVlFpUTBGVUVNM3ItbE56Tm5DV055aDAyYUtiWkdYMTdnSEU3RHgwTTcxQ05sLWlTLVN5b0FsQWZJcXQ2bjVLRFhxeG5HZUg3dW1kbndXeFRvdkMzbjRMSVROeFVqU1FHZjlzMHJ0RTFBY1diZGREQkdsblRzSWJZRWlOQXloSnJkblY4RkIwX3ByZl9uS3ZYTkFYeUl3a1l2UFHSAewBQVVfeXFMTzJRcWl4aDVPYnYyZmtDdUdtM1l4RDRmakpRMFRDMV9FTk5Xbjl0d295Y0l5R25iVGlnWmVFeGFBTk9xV3JhckZOaFgzUmtqSHhEU04xSVNhcFZYSXdwdjJ4Um1sSVhKUC11U0t2WThfd2FFRmFFZWJTNzNkOGpWdVBubVpOLTZYd0tyV2hKNkQ2MW9SNUZxdGRkQmIxQnNMVlFCS2xLQmRRMTRTakxIekQ3Y08zR1EtMVhzYXJSVlFBUGJLOWE3Mk12Zkl6aFdtSWNYcHdNY1RZb3NtQl9TY0pjNzl3ekpUYXNtNW8?oc=5",
-      "published": "2025-01-10T08:00:00+00:00",
-      "dateLabel": "10 Jan 2025",
-      "lang": "ml",
-      "area": "Alangad",
       "thumb": ""
     }
   ]
