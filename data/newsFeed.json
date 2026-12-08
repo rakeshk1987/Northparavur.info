@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:27:29.587125+00:00",
+  "updatedAt": "2026-12-08T01:42:52.921237+00:00",
   "areas": [
     "North Paravur",
     "Paravur",
@@ -29,6 +29,16 @@
   "count": 36,
   "items": [
     {
+      "title": "ഇഴഞ്ഞ് ഇടപ്പള്ളി–മൂത്തകുന്നം ദേശീയപാത നിർമാണം",
+      "source": "Deshabhimani",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVk96bmk3Yk5qcDhhdXoxZ2Y3T2NBVW43UUJsWjdrSldkcVZpV0NQX3JqWDJQeU9IODY3SWZockpyNUZKZ3lBdEZ5UXRaNzRSTzJkdE11amVpZ1ZPaEZWem9DWWNXZTlhdXZzM0xOYmxWMkFSN2NKRmRmOEk1ZnVSZnhiNUtrZ2xqeGFR?oc=5",
+      "published": "2026-12-07T21:17:13+00:00",
+      "dateLabel": "07 Dec 2026",
+      "lang": "ml",
+      "area": "Moothakunnam",
+      "thumb": ""
+    },
+    {
       "title": "Migratory birds return to revived Eloor paddy fields in Kochi",
       "source": "Onmanorama",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVUhBLTIzeFktNENsNGQtUDJfdmx6ODd2bnBrWXp1eGpINk5LU0YyVzRURjJJVlFhV2ZIcHFfTENjd05scl9ucFdJR2toSnMxSDlRdngwVkptTGhhRXdpaHZTN3BlYjVERTJHWWVwQjdFclVJNnJPZ0VVMDdKbTVuSVdfaHI0Tkw5VXJzcXAtMWduMnVDZWh3M0gtdTc?oc=5",
@@ -36,16 +46,6 @@
       "dateLabel": "06 Dec 2026",
       "lang": "en",
       "area": "Eloor",
-      "thumb": ""
-    },
-    {
-      "title": "കൂനമ്മാവ് ജനകീയ സമരസമിതി പ്രതിഷേധിച്ചു",
-      "source": "Deshabhimani",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOE0zTzRvdEVJUGJjeG5DTFotbzY5a3Y0MlhuYVZRY1BscTdwSk5USU5YelRYaGZpUXRVQ2pNR3VvVE5wZW54ZGlOR3ozbmxvaF96eDdpOE9WeFQwa09vWEszQXF4ZVlDVzFWMUI3Z2pIRUFCTXlZVkV1d2pEZ2VPVkpqdWZJQ29UZUJDbDg3N3ZwVVRVMFE?oc=5",
-      "published": "2026-12-05T20:41:44+00:00",
-      "dateLabel": "05 Dec 2026",
-      "lang": "ml",
-      "area": "Koonammavu",
       "thumb": ""
     },
     {
@@ -119,6 +119,16 @@
       "thumb": ""
     },
     {
+      "title": "Eloor Chowka-Cheranalloor bridge project clears revised sanction of ₹36.22 cr",
+      "source": "Onmanorama",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjJBdTNKRzBUclEyOVc1VUF3Z0I2S1BMb0JyTmkxZ2NTRUloSjd0YnhlOFdPQ1lJRlFBeV83WnR4SDhxcWZ3VF9rQ21BMWY1OHpNUnBpMTNqVHpUblpBR1dvYzN3MG4wazJVUDBDcFhhNmhWcVJsNXBYZmRjbUxFOXVwNTJRc3ozMzFFWkJ4dlEzS3J0VFhZY0ZnNW93V2Y0NWhUUDQzM0pibFpVc294dFdVUk42MDRDNmMtUG9aLWgyeURsSERReHRsSE9GWHQ1VUVB?oc=5",
+      "published": "2026-11-28T08:00:00+00:00",
+      "dateLabel": "28 Nov 2026",
+      "lang": "en",
+      "area": "Eloor",
+      "thumb": ""
+    },
+    {
       "title": "27 കോടിയല്ല, ഇനി 36.22 കോടി; ചേരാനല്ലൂർ – ഏലൂർ ചൗക്ക പാലത്തിന് പുതുക്കിയ ഭരണാനുമതി",
       "source": "Samayam Malayalam",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTlhxODJQZmN6aDhpRTRTVWhaOGYybVNhSlpDeXE3UGxsM3JNOEgtY28wZjRmcWstdDFvMzF2NzVyUlFUdWdnNllJZFpxVGpFS1RYYWNiRWVyRkllYXdGRUdtNXFoYXlpcldIZTMxTlZUU0pjS1pzSTRrYTMtbTNnWkRCWGFYdmY0U09qaUhvcHVsYndsWjNhRHY3aHg4M3hmYS1Bb3ZIYUJkRFZjZGI4SnNSMk9NYy1qa012U2NTWFlGQUkzV0VCdEhpZGxsa0NxUFF5bTN5TTNGUWYwRlJjetIB5gFBVV95cUxQUF9nYXBuY01mb0w2U3ZKbml2STM5WDRlc3BjX1Z4X3BDZVI3YVZQdmhhbGhnR2FtT2dtRjRXdmZ2ZWNUeHFxZDBEQ1RnSFVuQnl5X1g1MkdtUFlOMml2SnBOM1VXZW9WSHdXZ1lobkFCaGJzRnp5T0p3QnlVdWlxbXRzM2o5Tm85ODVyYTNtZ2o0cElVeVh1YnRyNFdOQnFTU3NDd0pmQmx6Rklsd2NRTDlLemFzYVZjdFRwYlYtbXMzc25sR1BmSmdSb0FoUk05ZDJjSDNqUkFScmNfekxlQlpFbjRvQQ?oc=5",
@@ -166,6 +176,16 @@
       "dateLabel": "19 Nov 2026",
       "lang": "ml",
       "area": "Pallippuram",
+      "thumb": ""
+    },
+    {
+      "title": "രണ്ടാം ഭാര്യയെ പിറ്റ്ബുൾ നായയെ കൊണ്ട് കടിപ്പിച്ചു; വരാപ്പുഴയിൽ ഭർത്താവ് അറസ്റ്റിൽ | in Varapuzha 58 year old man arrested for having his second wife bitten by a pitbull dog",
+      "source": "Malayalam TV9",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNGlkeUtyRWRuYW5HVUJoTE03STlyRHluRFhxNWZ5MVdsVlhOVlphY1ZkVFdwck5HTWlXdzBZdkNOZDlZR05xR2RRS28zREJub0h6UHE2VlBIcTU3UVZYUEQtdlVHRW1CUTdidTdXX1I2cmhyRVZ6czlWQU5lbkg1R25kRzR5Q202bWlEVlZYYmVoVWdiSGh2amppTXZibzZST0JDTzZYeFd2ZVc3cDVRYWlNRVZVc3dibGd5eXNBaExNQXpGbzJFOFJ6ZmY5ZlJkNjM00gHYAUFVX3lxTE9WeG5CamZDRngtT3UtampDUVVXQ21iaUxrRHRTR2V5NTU5Ukw4WDl2UUw5cEpYZDBBMmdJdmY3UVZ5NnpzM2NJcF9xODJyVF9mU1RPUm9Nb1RNaVJVNTJRX0dmQVRKbXBidWY0Q2xBa1VGY2xHNWQ3U0FUcVhDNXJCNzZOVzF2ZF9Zb2dQbWdReW1DN2NjakVnOTQxTDJYX2o3NlN6dEFQckV6VjlvZ1pMMjB2UmQtbjUzb3Utb1E1aTVVaHZlOU90YUJnbzhJTmNnOVd1RlI2Yw?oc=5",
+      "published": "2026-11-17T08:00:00+00:00",
+      "dateLabel": "17 Nov 2026",
+      "lang": "ml",
+      "area": "Varapuzha",
       "thumb": ""
     },
     {
@@ -219,16 +239,6 @@
       "thumb": ""
     },
     {
-      "title": "സ്ട്രോക്ക് തിരിച്ചറിഞ്ഞില്ല: 56കാരന്റെ കാൽ മുറിച്ചുമാറ്റി; പറവൂർ താലൂക്ക് ആശുപത്രിയിൽ വീണ്ടും...",
-      "source": "Media One",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2dYc0E2Mm5DbUJmME9sRWgzaEZVNERWaUd1M05tSGZSNkVReDRuNFlnWHBRejZEMUJJM3h2VWdjYmg2NUpNWEJBUUhXQUxaa3dZRmxabDZXcVVyeUVlMWZKdjhBX0R4STZKNVpFcVdYc0xSRzJ0bUhxY28wQjVJanZUcnZ0WmVvbUNicVZoSGwzLWZlMERhNVRaWTNpVVAySE4zVU53Q09yekxo0gGyAUFVX3lxTFBjem56dGlrd3gtLTR5V0JheVYzdk1wN1llclRNUi0yNkI0V0lyOUZKbDZfTHBmSWdmd1lteFhZakxOZHNlQmp6QXFNaWtDU0VHZ05XU1VEOEFhaXFGZTN0VFp0ZjNEY2pPcTlya2N4TFIzeUxFczkxaGhvTktYSEJSbU41cFpTSHlWMVFjeUJDaGVoOEFMRTh2MFpCaS1BODc5c3ZPcFd0YXhldFNyQnZQSlE?oc=5",
-      "published": "2026-11-09T08:00:00+00:00",
-      "dateLabel": "09 Nov 2026",
-      "lang": "ml",
-      "area": "North Paravur",
-      "thumb": ""
-    },
-    {
       "title": "ചെറായി പാടശേഖരത്തിൽ മുതല: നടപടികളുമായി വനം വകുപ്പ്",
       "source": "Deshabhimani",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aUTU4eGFGLU5WM1dBbEV0VnZuWF9kNVFOWWpoVF80aGdTdEVlMVdDM3lHYXhzYlY2akN6SEd1X0l1dXk4N2JRS3RxMHlQU0pvN0w5ZUlHYnpmQTFjUklFVlNFbXp0NFE5aXVJMG1lY2gzYWtMaGJ4dlB3?oc=5",
@@ -239,6 +249,16 @@
       "thumb": ""
     },
     {
+      "title": "മാട്ടുപുറം–ചേന്ദമംഗലം പാലം നിർമാണം തുടങ്ങി",
+      "source": "Deshabhimani",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSkJRZEtlcXcwaGxhWlQ4aUJXY3ZpVl9ERGJaNnk3b2gzd0ZRdDZ0Z3N3bTBTWmI4ZzZHRlRkTm9hT0JOaWozNXpOYzJrWHNWV0dMWkZvOGwtaGlqMEJFUzdfSzJpN2xTaW5fNnFMSWFlanRoaHJ0ZzRKRlJPYTB3czI1bHJ5RkJtdzFOSm5R?oc=5",
+      "published": "2026-11-08T08:00:00+00:00",
+      "dateLabel": "08 Nov 2026",
+      "lang": "ml",
+      "area": "Chendamangalam",
+      "thumb": ""
+    },
+    {
       "title": "വൈകുന്നേരങ്ങളിൽ സമാധാനം തിരയുന്നവർക്ക് പുത്തൻവേലിക്കര പാലം ഇനി പ്രിയപ്പെട്ട ഹാങ് ഔട്ട് കേന്ദ്രം | Puthenvelikkara Bridge | I V Sasi first movie Utsavam | Periyar Chalakudy river confluence",
       "source": "Manorama Online",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0xHaUpobWxFbVZxbW5lRmdqRzkxMEU2cmotQjNPM09Nb0hQYVNralo0VklEMWpKOFVuemYyaGpEcTIzRTR3bnR1MTkzRnBDWU8xYU9LMzd2clpmQXZfN3g1LWs5MjRaNExlcnZLZXM3UThFUEQyNDRmYlU2QXRwMmZ2d0k1TnNKbXVoYnFiNVNGOVN2WTluNGRIQUlEd1hKU1k0Vmhn?oc=5",
@@ -246,16 +266,6 @@
       "dateLabel": "04 Nov 2026",
       "lang": "ml",
       "area": "Puthenvelikkara",
-      "thumb": ""
-    },
-    {
-      "title": "ചെറായി പാടശേഖരത്തിൽ മുതല? നാട്ടുകാർ ഭീതിയിൽ",
-      "source": "Deepika News",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWDRVbl9NcTlZdHZZQkNrcF9JZFEwYTV1cjBUQlQtVVZHdFUyZ09KOWtSTTAwdUxjTXF2dm93TmtTR29TOFdrNGZLY29WNHFuVm9iSmw0SkY1MzkzNWJfN2ppcHJhOTBfZ1RCMVpfclZWRTJ6aWV5SGFuWi1QYzQwOURpWjA5TzRVak43UEdyM2RIWXUyWHl6dG8xTk5odTFwRTZELTVUbFo?oc=5",
-      "published": "2026-11-02T08:00:00+00:00",
-      "dateLabel": "02 Nov 2026",
-      "lang": "ml",
-      "area": "Cherai",
       "thumb": ""
     },
     {
@@ -377,19 +387,19 @@
       "lang": "en",
       "area": "North Paravur",
       "thumb": ""
-    },
-    {
-      "title": "Muziris to be developed as international heritage tourism destination",
-      "source": "Kerala Tourism",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DWG96MVhrSnl2UXZtY3lRWmZ3NWR6NnRJMGVsUlV2OW0yRzZRSnU2N2hEcHZ2N1RjSW5NM3l6NTE1Q0VsQkwtblNWMGl2SURYa2NidF96UU1wRWJwVW9BM2RMU19OWHQ0NHc?oc=5",
-      "published": "2026-10-06T08:23:37+00:00",
-      "dateLabel": "06 Oct 2026",
-      "lang": "en",
-      "area": "Muziris",
-      "thumb": ""
     }
   ],
   "nh66Items": [
+    {
+      "title": "ഇഴഞ്ഞ് ഇടപ്പള്ളി–മൂത്തകുന്നം ദേശീയപാത നിർമാണം",
+      "source": "Deshabhimani",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVk96bmk3Yk5qcDhhdXoxZ2Y3T2NBVW43UUJsWjdrSldkcVZpV0NQX3JqWDJQeU9IODY3SWZockpyNUZKZ3lBdEZ5UXRaNzRSTzJkdE11amVpZ1ZPaEZWem9DWWNXZTlhdXZzM0xOYmxWMkFSN2NKRmRmOEk1ZnVSZnhiNUtrZ2xqeGFR?oc=5",
+      "published": "2026-12-07T21:17:13+00:00",
+      "dateLabel": "07 Dec 2026",
+      "lang": "ml",
+      "area": "Moothakunnam",
+      "thumb": ""
+    },
     {
       "title": "ദേശീയപാത 66: അരൂർ - തുറവൂർ സ്ട്രെച്ചിൽ 95% നിർമാണം പൂർത്തിയായി; ജനുവരിയിൽ തുറക്കും; തുറവൂർ - പറവൂർ സ്ട്രെച്ചിൽ 88% നിർമാണം പൂർത്തിയായി",
       "source": "Samayam Malayalam",
@@ -398,16 +408,6 @@
       "dateLabel": "04 Dec 2026",
       "lang": "ml",
       "area": "North Paravur",
-      "thumb": ""
-    },
-    {
-      "title": "ദേശീയപാത 66-ൽ, നിർമാണജോലികൾ നടക്കുന്ന ഭാഗത്ത് അപകടം പതിവാകുന്നു",
-      "source": "Mathrubhumi",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmkyTDZrSlhHNFBKeHhuVzZpSzg4QzdHdV9qRFcxWjY0d3R1YWRRRk5saG1OMmxBTTNkcEtyMXVsdEZUVTJrUl84b2ZEQ1o2eWRJZ0dXMmtmY2pnVUw4SE5aLVhCM0YwQWJHT2dKN0FwU2J3SDhjZW5JdVBUeE9CeXNoWjJCTkpXODdoSDZZRHRLdGZveDIyZDh3aGpnbUk0WnfSAacBQVVfeXFMUExVTHhrakE4Nk1FY0RqQWZCb3hnVG5PZU9hVVRwQzBObFM4dFd0cTNqY1NBS25LdmtKanc5ajhaNXVQdU5DUGVLdDVoTTJLY0cySEZzMjNQaGVJLTFrN01FbnRHVE1yQllYbS1XUWZ0ZFp4cUxFSDRaOTlCem42MmZad1kyWVREUzZKQ2RrYTV4UEZjcXJmMVlySTEySHV4bHhhY3Z2OW8?oc=5",
-      "published": "2026-12-02T17:02:38+00:00",
-      "dateLabel": "02 Dec 2026",
-      "lang": "ml",
-      "area": "NH-66 Corridor",
       "thumb": ""
     },
     {
@@ -448,16 +448,6 @@
       "dateLabel": "04 Nov 2026",
       "lang": "ml",
       "area": "NH-66 Corridor",
-      "thumb": ""
-    },
-    {
-      "title": "NH66 Edappally-Moothakunnam Gets Prefab Construction Push",
-      "source": "urbanacres.in",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbVMwMV9KNDdiWXpyWk9aWE5aNG1DUzQwR3dCQ0tRTGxUOTBXazhQMjQwVTIxQnIwczl6TGZocjd2Unh3aFl0dEl4MnZtd3paOGFCYTZtcXBGYUlPREhjOFpRYlR0QVNycGVzMVlnaDVnM203Q2FhMGtGSmJyc2J1QmNTeDk0dw?oc=5",
-      "published": "2026-10-28T07:00:00+00:00",
-      "dateLabel": "28 Oct 2026",
-      "lang": "en",
-      "area": "Moothakunnam",
       "thumb": ""
     },
     {
@@ -509,19 +499,19 @@
       "lang": "ml",
       "area": "NH-66 Corridor",
       "thumb": ""
+    },
+    {
+      "title": "പാലങ്ങളും റോഡുകളും അപൂർണ്ണം; ദേശീയപാത 66 നാട്ടികയിൽ നാളെ മുതൽ ടോൾ പിരിവ്",
+      "source": "Samakalika Malayalam",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZGFvdkVSdmRTUWVuNjNmVFdmQXhLdkxadEhJMkhwMmtZdHkxeUZrZXJMbTREVmw0Uk8ta0U5N2lnMXlHeVpmc2lZVnRhWTZBNkxXYzFPaTJ6V3phY0xSVER5Y2NYOGk0R0h0dGs1QllSWUE3ZkZPN1R0cVJRN1c1SUp4T0NYdjdjM0MteWE1c0tiRDlSS1gyYnlNZHZoTFRLZHdzNmw4NFFjNkFVYVpFMTY4ek9wUmRuUjViX3Z1YkFvRFBDbGFSWUZpZ1NNZlJSNXlIRExUc0FUQdIB5wFBVV95cUxQWlRCNnAzUDRkaUlSSnRpRHY5WFp0Q3hiTkJfN3RkS2pwa2hmNS05R2NVTklzVDRjb3RpMXhCdGQwSmNjdjJ5dDRvWkhoWEpaU205ZVJQZFNKYmozcFBJOVV6SWs3bFJfVU1tVnNGbnZvcjJvT21sWF9BV2JkMndtaVlBb1JnZnUxdElqRGVRNWdCd3dvNFg3VklCZC1kUU9SOG4wSUktYzVEeV8ySmZUMHh4M2JuZWpNdVIwVEZVZWNDZm1XeTQ0dWRkRDJpRXNqek9DQ2x3cWQxMWE1TzRNRmxwLUp5VkE?oc=5",
+      "published": "2026-10-07T07:00:00+00:00",
+      "dateLabel": "07 Oct 2026",
+      "lang": "ml",
+      "area": "NH-66 Corridor",
+      "thumb": ""
     }
   ],
   "eventItems": [
-    {
-      "title": "Port Muziris Hotel Appoints New Operations Manager",
-      "source": "https://safariindia.com/",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOazBSLW1RMGp3SnhfSWFnN1FLQmJXSmFERmRMWHhGTlc2YW5GWkx0OVdDTG9rekYxVXZ6dUtoUW1YdnJlYXdNVnh6RkN3cjAwZk44UFdRZnBEeUtrMXZPRTd6S0lTM1d4RFg3VHNSUUNBMEVaU1dXS0NIbkpxLUR1bA?oc=5",
-      "published": "2026-11-30T07:47:55+00:00",
-      "dateLabel": "30 Nov 2026",
-      "lang": "en",
-      "area": "Muziris",
-      "thumb": ""
-    },
     {
       "title": "Kader Attia outlines plans for 7th Kochi-Muziris Biennale",
       "source": "ArtReview",
@@ -538,6 +528,16 @@
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORXZFRk5fZHk2TkJnQmlOdXFDOFhHX1dxR202U1MxS3pnTUswSGozLTZlV012NTNGVjBmU3hYc0ZpSXFsdG1NTktpTDJnb0taQlF1M0tNdkVkQ0QwR0Q3VVVmRFp2Sm1LblNCU3BVbVNPMEdudHZrampfSlZvSktKTEQ5cUJwT3gwX3VxajliVmF1RGZLX1BNZWlmdVJ6Y3VMSG4wa2N6eDhBNXBZUTF1MlJpZDZFT0UxckpSM0J4czhPTF9TMUJPdTRfX0NXQdIB0wFBVV95cUxObzd5Z0NIYVZUMG5iUDBpcG9FenFtUkhpTnF1dkswZ24zSExXbjV4bU55NlJJa3k3c01PZ2VqcE1GN3pMbXJCMnFCdWRzS3lhMW1QZEJqd3prSjl2WDR6LVIzTlhCMzJvS19fazB5UUVKNVNVT2x6QklHVXZMMy1JR3RzajhDcVU2QzFMSC1ZcGFSaE1NZnJjUF9MODRuVmhRdXpROVdLTzB2di1JZWp6RENxd182UkdqUF9IY1pLbnlfUlEteFJTdGQ4cEc4VVNzQmhF?oc=5",
       "published": "2026-11-13T08:00:00+00:00",
       "dateLabel": "13 Nov 2026",
+      "lang": "en",
+      "area": "North Paravur",
+      "thumb": ""
+    },
+    {
+      "title": "Four persons arrested for attacking youth in North Paravur",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmZ3YU1ESEE5ZWpSS0xHU0VCNXJmeHBKMHd1NVFVXzVzU01yRXAtQm5IWEFEZF9jX0tiV2Z2cU15ZmtpUktyM2NXamFPTE16QkxoTUxWQ3pXeGhjOU5NeXVlY2VqUFR0RWFSUS10MUZrbjNnYXZINUtEaTVwaWNMMmRKN2tuQkZIYnpGUlpsUGxsN0x2NTZhVDhZZklIM19JcmUwMFV0SkxhVFdwcEdEc2FhMlFKemxfVFBpZExOa2RHVGx2eFAtdjJ3WdIB0AFBVV95cUxOSTM4ekdsTFNHLUlZU0RHbWljUmdQTGliZnhMc0U3ZXl4TE1uX25mYzdEVXJPZ0tYSl82NGQzSUdyaUd4U2FIWWhlMHRGVEgwbmI5STEwNURaenplUmFtNlViU2p0YUszRmRNWXRFaWUybkRxaUhmNjI5WEplaTdjMURtU1U1aWE4SEI2WjN5THpLYk1iclh1MU5KOXhnZ3p1RnpUSUMwT3V3U3FCQlJ3bmtGTUJtYXJYb2E2XzBjVUVKZWswMXpWZUFpWWtyMVd0?oc=5",
+      "published": "2026-10-02T07:00:00+00:00",
+      "dateLabel": "02 Oct 2026",
       "lang": "en",
       "area": "North Paravur",
       "thumb": ""
