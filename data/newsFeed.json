@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:04:19.672424+00:00",
+  "updatedAt": "2026-12-12T05:37:55.506469+00:00",
   "areas": [
     "North Paravur",
     "Paravur",
@@ -29,6 +29,36 @@
   "count": 36,
   "items": [
     {
+      "title": "ചെറായി ടൂറിസം മേള ലോഗോ പ്രകാശനം - LOCAL - ERNAKULAM",
+      "source": "Kerala Kaumudi",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GX1NuRUlKZ1FMZEZWcm9USHlja1oyZW9OZ25QX1dCTkRGemUwSlJSbjM0eG1kdzBjS015MkFGMnhjT2RyUTJ0VUlYb0J1NzFVMnNEWjlFTUh2Um15QXFwNFhkYUdUY0NBZW5QT3Rfejd5cnlHSzBEaXZQV3R1NHc?oc=5",
+      "published": "2026-12-11T18:07:52+00:00",
+      "dateLabel": "11 Dec 2026",
+      "lang": "ml",
+      "area": "Cherai",
+      "thumb": ""
+    },
+    {
+      "title": "പുതിയ തൂണുകൾ വരും വലിയപണിക്കൻ തുരുത്ത്-മൂത്തകുന്നം പാലത്തിന്റെ അപാകം തീരും | മൂത്തകുന്നം പാലം: താഴ്ന്ന തൂൺ ബലപ്പെടുത്താൻ പുതിയ പൈലിങ് തുടങ്ങി",
+      "source": "Mathrubhumi",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUUlJVXh0WlRKeEZoel9BUnNpeHpwQ2ZUS3EzdjdzWFk0amZ0c1BXV0lQbDhIRnV2ZW5najBQYUlwOHNTNGNSVjFKcEctdmVyaGZYZGV3Y3IzeGpIb0l2b0VVMDNaWmJyNFZaamd2MjZwb2ZOSnI1bVg2OVkzcWRZYnRzVTNNa1libEdLLXQwVlFELUgxcTlZRGUySVFrUUF0aDln0gGoAUFVX3lxTFBKci1IV0hqV1hHRjhNdGNpVVkwM1l2ZXlhaVVSTDNVbTI1YXBoNTJwM2ZsVmRrVjR4QmNISmtIRDRzWkNsU2dNRWtiV3otWXlPOEZjQ19wTHIxNm1fQmJTcnpyZG5ieERjMm5tVnBrdG9uRm5HdV84WVp3eDBuV1NNNG1DYkg4UElROVh1bWkwSFkzWnl6dElRX3ExYTRnZnR2YU9raFd5NA?oc=5",
+      "published": "2026-12-11T16:48:11+00:00",
+      "dateLabel": "11 Dec 2026",
+      "lang": "ml",
+      "area": "Moothakunnam",
+      "thumb": ""
+    },
+    {
+      "title": "കൂനമ്മാവ് മാർക്കറ്റിലെ അടിപ്പാത നിർമാണം പോലീസിന്റെ സാന്നിധ്യത്തിൽ തുടങ്ങി | കൂനമ്മാവ് മാർക്കറ്റ് അടിപ്പാത നിർമാണം പോലീസ് കാവലിൽ പുനരാരംഭിച്ചു",
+      "source": "Mathrubhumi",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWE14cDZ4QVZldnRzMGNaRC1UeG05Z2tfS0h0eWZReHBlQUN3Y05TVEx5ZDRaczNQZXdySmZBV1dxRHdNUnpDUkQ5UmYwYlFNMWZ0WHNjelpTNWJuUUR1SlJZMGNNNDkxNEJUdXVUTElVQ1ZyQ2ZPYVlOMUlZT1ZrZHhoV3JmZHk1XzlVZHlVZDFmc0UzTk9ieS1MN2dDRVlsLWIzeVZGMHlqM184QjBpZHA2NUbSAboBQVVfeXFMT2J1c1E0YnFhejRodUN0cTJyeHRRVEtmdTI0V0RjTG1Ec2I1UjFpWXY0VFlhckRRLWM1Q2pxTFJiNmRWdFZxNTRXZXd5VVVjdXplZlNlM0xJMXItNDh0Tk96RlZuNmZfZmZJOTg5OG52RUc4M1hRckRldGhaMllLQjZRUmFWSFNTaFdZOWZ0ZHVUc3pBUnpET1dvWGNMRHkxRHpDVGdkX2tyUjVSa25xV29pRjZWV3lsTWN3?oc=5",
+      "published": "2026-12-11T15:58:43+00:00",
+      "dateLabel": "11 Dec 2026",
+      "lang": "ml",
+      "area": "Koonammavu",
+      "thumb": ""
+    },
+    {
       "title": "മൂത്തകുന്നം– -വിപി തുരുത്ത് പാലം നിർമാണം പുനരാരംഭിച്ചു",
       "source": "Deshabhimani",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM1RoRWQzc3BueEdEWmJHMUxaXzg4NmFKUVNFZHNUODhEQkJKWWNUYVk3UWs2N3hUdjZxY0F5dDFzS2wxXzdnakloZTRqQmtfalFXdC15RkR2OFN1T294b0pCWEFoQzBuRVk4ZXdGLW9md2hDTldPMnFxSWlfVkpqeGsyZVNPT1hyMG1Kakl0MmZEZmM5b2l1aDZNeHhGclBqT001QS0xcw?oc=5",
@@ -39,16 +69,6 @@
       "thumb": ""
     },
     {
-      "title": "ചെറായി ടൂറിസം മേള ലോഗോ പ്രകാശനം - LOCAL - ERNAKULAM",
-      "source": "Kerala Kaumudi",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GX1NuRUlKZ1FMZEZWcm9USHlja1oyZW9OZ25QX1dCTkRGemUwSlJSbjM0eG1kdzBjS015MkFGMnhjT2RyUTJ0VUlYb0J1NzFVMnNEWjlFTUh2Um15QXFwNFhkYUdUY0NBZW5QT3Rfejd5cnlHSzBEaXZQV3R1NHc?oc=5",
-      "published": "2026-12-10T18:52:33+00:00",
-      "dateLabel": "10 Dec 2026",
-      "lang": "ml",
-      "area": "Cherai",
-      "thumb": ""
-    },
-    {
       "title": "കൂനമ്മാവ് മാർക്കറ്റിലെ അടിപ്പാത നിർമാണം വീണ്ടും തടഞ്ഞു | കൂനമ്മാവ് മാർക്കറ്റിലെ അടിപ്പാത നിർമാണം വീണ്ടും തടഞ്ഞ് സമരസമിതി",
       "source": "Mathrubhumi",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdzJwb3g5YTlTbTlGcW1RcnQwWXYzMFhQWldWNEVxelZTUnJsSUg0S3RpQjg1R2JhUnkzY2txcE9QR0FtREd4UTlMSWlDRk5ueUs5UDIwcG8tSjlHQzZjTE1UbHZneFRSQURaYlhpY3pjM2VwdG0wUnJsOUJnYjkxVDh2UV9rbXRjenVSc1h3MUdnbG45WHkybU9RamN6YVU1NE9yYm1lcnphZEJvdk9OYXZUQXczMEFuSjNtT1dWRGJuUUdiNkdjbdIByAFBVV95cUxPdzJwb3g5YTlTbTlGcW1RcnQwWXYzMFhQWldWNEVxelZTUnJsSUg0S3RpQjg1R2JhUnkzY2txcE9QR0FtREd4UTlMSWlDRk5ueUs5UDIwcG8tSjlHQzZjTE1UbHZneFRSQURaYlhpY3pjM2VwdG0wUnJsOUJnYjkxVDh2UV9rbXRjenVSc1h3MUdnbG45WHkybU9RamN6YVU1NE9yYm1lcnphZEJvdk9OYXZUQXczMEFuSjNtT1dWRGJuUUdiNkdjbQ?oc=5",
@@ -56,16 +76,6 @@
       "dateLabel": "10 Dec 2026",
       "lang": "ml",
       "area": "Koonammavu",
-      "thumb": ""
-    },
-    {
-      "title": "കോട്ടുവള്ളി–ചെമ്മായം റോഡിന്റെ അപകടസാധ്യത കൂട്ടി",
-      "source": "Deshabhimani",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY0xfbE42MW9pSW1YSzhlQ0l3bE1saS00STIwQld0dTFaX0IyRl9oMnB2ZUdoS0tzVS12TmZram1vRTJIbllaVXEzQzU5cGRObEFKcGtTemRTUGpHZW9reVpQLXVBWGNUbFpaSUZWNnpzSGxUcnZLYWhLVjI4RE40WjBLQUc1SU9PYTVnSkdNazdxWC1pU1E?oc=5",
-      "published": "2026-12-08T19:48:49+00:00",
-      "dateLabel": "08 Dec 2026",
-      "lang": "ml",
-      "area": "Kottuvally",
       "thumb": ""
     },
     {
@@ -129,6 +139,16 @@
       "thumb": ""
     },
     {
+      "title": "മഴയിൽ ചെങ്കല്ല് കുത്തിയൊലിച്ചെത്തി ചിറ്റാറ്റുകര അടിപ്പാതയിൽ ഗതാഗതം തടസ്സപ്പെട്ടു",
+      "source": "Mathrubhumi",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRndlNmdZdjZfRmZnYlk5dWdjWFVDNmNOb1hXR0VHSVd0aW91ZmloZlZ4N3FDZU9GQktxdlhFTldBV0FVX2hRY2VsRDQwb3NwNC1aS0hHaGZYQktKR3lWVlZ3TmJQT0dvb2REQUt6Um52WkxBZFJWSzBscm8wOXpvUXRfZWJaOTh4N0VYRGs5WmxDMmRSSEtsZ19ocHE2TjRTMUJMMHhxQ2V0TTlCNDdrMNIBtgFBVV95cUxQOERfX0RwOEVGRms4ZEJGU1ZHMUlEV2JuNnFTQ2dNRldTYTVkdFBsSENRZWYwa1V0VXlJdGlpNjZDZF8wMExGQUFMRVdKa1B3cTlheDFwRUhqUzV6SjR2ZTVrNk92Rld0MHBhTTh4S2JJSy1TTHNiczNxQzlzckJWVXJmWTlIMVRoTjVrTUU3V2I5TGxIaUxKWTVoMUxHSnVfUnBSc2NfS1pabDlpYV9DQWRfbFRGUQ?oc=5",
+      "published": "2026-11-29T08:00:00+00:00",
+      "dateLabel": "29 Nov 2026",
+      "lang": "ml",
+      "area": "Chittattukara",
+      "thumb": ""
+    },
+    {
       "title": "Eloor Chowka-Cheranalloor bridge project clears revised sanction of ₹36.22 cr",
       "source": "Onmanorama",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjJBdTNKRzBUclEyOVc1VUF3Z0I2S1BMb0JyTmkxZ2NTRUloSjd0YnhlOFdPQ1lJRlFBeV83WnR4SDhxcWZ3VF9rQ21BMWY1OHpNUnBpMTNqVHpUblpBR1dvYzN3MG4wazJVUDBDcFhhNmhWcVJsNXBYZmRjbUxFOXVwNTJRc3ozMzFFWkJ4dlEzS3J0VFhZY0ZnNW93V2Y0NWhUUDQzM0pibFpVc294dFdVUk42MDRDNmMtUG9aLWgyeURsSERReHRsSE9GWHQ1VUVB?oc=5",
@@ -146,6 +166,26 @@
       "dateLabel": "27 Nov 2026",
       "lang": "ml",
       "area": "Eloor",
+      "thumb": ""
+    },
+    {
+      "title": "Puthenvelikkara Water Crisis Deepens as Sand Bund Delays",
+      "source": "urbanacres.in",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaWE2TlViUmk2OFBLcGFmMWpiUW9LMU1SSlVZaVg2eTFmV0FCS29rLTAyNUt5bjQzZEFHUUhSOHN5U2hWRGtJOC10Rk9QSHhkdERTeDlFVXVXcm9pOENZb2FuZkhuQkR1SzN5RkhOM3BpNzNwc3VXRnZIUW5JNFJBOGU0RlF0SDJqcnBibE9FSFJOYlRTYVJmeEl5ZEtpakNXWUxV?oc=5",
+      "published": "2026-11-23T22:39:04+00:00",
+      "dateLabel": "23 Nov 2026",
+      "lang": "en",
+      "area": "Puthenvelikkara",
+      "thumb": ""
+    },
+    {
+      "title": "Keralam CM assures assistance to 56-year-old who alleges medical negligence at taluk hospital in North Paravur",
+      "source": "The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNeEpvM1ZxSTRkRl9Qb1hhRF9EYkNVVHhNSTctY1F1Ry1Zdk16U0VXS2NobzVfNGVCT1hPYUJaN3BwN0g5ZFR5V0w1VkVvWm9oVXYtRDdIcEpRc29Eb25TcTFzdUN2OEJWVHlpZEJ0aHJqbE5FRWszXzkwbWU1SjNyZm1QUFdYaHhSbWZJRUFJSTl1MVdULXBPWlJfOVB6dElIelppTXAtWWVOd3NmMG5vLUNHMTlZRDZVYmZQalJhdFFRX2cyYm92WExDU3VuaWQtcnN5TVVUY295UFpWTnJuUmZKbTNfdlRPUHRLN3BhLXNBR29sSUE1VlZJNFZJWjhSS0lsSXFGc9IBjgJBVV95cUxPLTlydVJkNkpJR0N4c0hSclhsQUlldWVzMWtXbEo1QldxeDFBQ3FaZUdGUUNzcEZMN1c3Zmg0aG1PVzhBcFQyR0FlR3pBUW94aDVRU1I1RkRKeHZodjN2R1A3R1kyLS01VE9YT1c5WndoYkRWdzZZWTNweEJnNDI5bVBKU0M1U1VYcDFkU21rMUJILWpJRWdxNXdNUmw0cC16bV90bGxhVGpWRlRTYzFYajdqWk1nNWFiS21OSHRqeXUxWERjemRXcnZwcmtOaGNJUnE3SzJSRFBwRC1hSVl5UXlET1pMY3lycFR1cDgwdzRBSEFKS0dwTUVleGs4TENpTGtTS1I2WkFaUlUzc0E?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
+      "dateLabel": "20 Nov 2026",
+      "lang": "en",
+      "area": "North Paravur",
       "thumb": ""
     },
     {
@@ -179,6 +219,16 @@
       "thumb": ""
     },
     {
+      "title": "രണ്ടാം ഭാര്യയെ പിറ്റ്ബുൾ നായയെ കൊണ്ട് കടിപ്പിച്ചു; വരാപ്പുഴയിൽ ഭർത്താവ് അറസ്റ്റിൽ | in Varapuzha 58 year old man arrested for having his second wife bitten by a pitbull dog",
+      "source": "Malayalam TV9",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNGlkeUtyRWRuYW5HVUJoTE03STlyRHluRFhxNWZ5MVdsVlhOVlphY1ZkVFdwck5HTWlXdzBZdkNOZDlZR05xR2RRS28zREJub0h6UHE2VlBIcTU3UVZYUEQtdlVHRW1CUTdidTdXX1I2cmhyRVZ6czlWQU5lbkg1R25kRzR5Q202bWlEVlZYYmVoVWdiSGh2amppTXZibzZST0JDTzZYeFd2ZVc3cDVRYWlNRVZVc3dibGd5eXNBaExNQXpGbzJFOFJ6ZmY5ZlJkNjM00gHYAUFVX3lxTE9WeG5CamZDRngtT3UtampDUVVXQ21iaUxrRHRTR2V5NTU5Ukw4WDl2UUw5cEpYZDBBMmdJdmY3UVZ5NnpzM2NJcF9xODJyVF9mU1RPUm9Nb1RNaVJVNTJRX0dmQVRKbXBidWY0Q2xBa1VGY2xHNWQ3U0FUcVhDNXJCNzZOVzF2ZF9Zb2dQbWdReW1DN2NjakVnOTQxTDJYX2o3NlN6dEFQckV6VjlvZ1pMMjB2UmQtbjUzb3Utb1E1aTVVaHZlOU90YUJnbzhJTmNnOVd1RlI2Yw?oc=5",
+      "published": "2026-11-17T08:00:00+00:00",
+      "dateLabel": "17 Nov 2026",
+      "lang": "ml",
+      "area": "Varapuzha",
+      "thumb": ""
+    },
+    {
       "title": "Kochi medical negligence row: Police book North Paravur Taluk hospital doctor after victim’s protest",
       "source": "Onmanorama",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUWMtRXU3MVR4OC1MV2k4T0dmYkZHWlY5MlctVFNHOG9aRWJEcVN4d1Z6WG91NDB4OG5vWi1qbDk2YVBGNm4tS1h1NkxZZVRJVUZxTUVqQ2dFdW9ndnNlSTgzY202QW41NnJzN2xYZ1otYTdMOFVHN0p2U2gtTGN5V2U1Y3dtLUNNazNsWGNxVkUwNFExbDlPU1lQbF81LUE?oc=5",
@@ -206,36 +256,6 @@
       "dateLabel": "13 Nov 2026",
       "lang": "ml",
       "area": "Moothakunnam",
-      "thumb": ""
-    },
-    {
-      "title": "വടക്കൻ പറവൂർ താലൂക്ക് ആശുപത്രിക്കെതിരായ ചികിത്സാപ്പിഴവ് ആരോപണം; പരാതിക്കാരൻ ഇന്ന് വീണ്ടും സൂപ്രണ്ടിനെ കാണും",
-      "source": "Asianet News Malayalam",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeEFLUjM3WHZ5Z3A4azYweGRtYzFsOWNWVzlqMEhwUnpZeU54ZWNtTHlRVllRTzk1TmRweWtSVTQ2MUNWbVI1RGtCM2Jmck42TWxlZVhzZGRzN2NNQVo3aG1aUzdMY19BajRlbENQNS02a2RVckktWXNZS3V1WUFVRzNUazM4RXA5MHo5bEQ4ZmV1dFZScXByTEphSDVKS3g0RjlTWHJkOUl0cWdicnJ4Q2xMejFkc1hFT1ZubklXdVFud21KenA5Y2ZaS2h1UGRQdkhTUFpwWmdrdjVMbUVZVUJ0VTZmaWZtZlVndVRETGlzdUd2ZFpqZGNn0gH_AUFVX3lxTFBGTDNlbzlBUUQzZFJ3VmlCWTJWNkc1ZTFGUDhLVXdXYTRubW1qWjBxVWthNkZFRGtHeVl3bVA1VDNBQkZtWUFTSjdKN0FxMC1yWmd3TFdmME5qVmJSdExmOENSUWtHaDYwVlFkX1N0Q0syM0MtMjZ5RS14Y3FJdlFZSHZCR2w4R2txcUxPc2hBcVU4ZGw1X1N1bDRDNlI0Q0Flb2s5a24yNE9yTWdQeW9lRXlpT0xzZmh5T1dMSUZ2ZEhFQXNPR2tya0tJdUpUWkpBMGttd0daMFMxN1VZbFdoZ1RnYVV1cHdMSmZyN3J6MTYwb3BPb0pnYU5ncDB0OA?oc=5",
-      "published": "2026-11-10T08:00:00+00:00",
-      "dateLabel": "10 Nov 2026",
-      "lang": "ml",
-      "area": "North Paravur",
-      "thumb": ""
-    },
-    {
-      "title": "വടക്കൻ പറവൂർ താലൂക്ക് ആശുപത്രിക്കെതിരെ ചികിത്സ പിഴവ് ആരോപണം; സമയത്ത് ചികിത്സ കിട്ടിയില്ല, കാൽ മുറിച്ചുമാറ്റേണ്ടി വന്നു; പരാതിയുമായി 56കാരൻ",
-      "source": "Asianet News Malayalam",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPa3RwQ3hET1g5eW1CSGEyVnFuZFdCbFJpT185NHdFd1VvZHVzcTdiX3hvX1M5NktIc0dUYS1mMVAzTllSbkFxWkRTd3Z4bFJ3QU5NLVdJcHNiVWl3anNXS0t2TWJMM1Zxb1huQlFYSWdhWnllNE5STi1CTEFubktKVUN1V0kwRGRfX2VZalhZd3dpcnh2TUkwLUVzQ2loc3RJQnlLV3o5TFhTeW9NejFqdmpfZDVmaDZxcDZwUzFDdlFKV0ZlemF0bTRR0gHPAUFVX3lxTE9VcG00bk9kUnFjeFRsc1BoY0lhbldPcGJ3MGt1X0JOS3hPbG5MdmR6cmpPRU4wM25rV2gxQnJ2Xy0zS2tORWliYjI4MFNJdmdkeFhBZXhaMlRYNzZ5X05Nb2UtUWdSMW5zcVpsVWp5Ul9nREhGelAtcHBNaWxXU0todnllMTBzWmMwNFpqdDVoNjdRLWU2VHAzR0M1eFJ2WkRiZDZoSHFSU3J2WU9SbzdsYkRTd1F2TFE3Zm14TlFZLVpEYmtieEh0RVl1OGtCaw?oc=5",
-      "published": "2026-11-09T08:00:00+00:00",
-      "dateLabel": "09 Nov 2026",
-      "lang": "ml",
-      "area": "North Paravur",
-      "thumb": ""
-    },
-    {
-      "title": "സ്ട്രോക്ക് തിരിച്ചറിഞ്ഞില്ല: 56കാരന്റെ കാൽ മുറിച്ചുമാറ്റി; പറവൂർ താലൂക്ക് ആശുപത്രിയിൽ വീണ്ടും...",
-      "source": "Media One",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2dYc0E2Mm5DbUJmME9sRWgzaEZVNERWaUd1M05tSGZSNkVReDRuNFlnWHBRejZEMUJJM3h2VWdjYmg2NUpNWEJBUUhXQUxaa3dZRmxabDZXcVVyeUVlMWZKdjhBX0R4STZKNVpFcVdYc0xSRzJ0bUhxY28wQjVJanZUcnZ0WmVvbUNicVZoSGwzLWZlMERhNVRaWTNpVVAySE4zVU53Q09yekxo0gGyAUFVX3lxTFBjem56dGlrd3gtLTR5V0JheVYzdk1wN1llclRNUi0yNkI0V0lyOUZKbDZfTHBmSWdmd1lteFhZakxOZHNlQmp6QXFNaWtDU0VHZ05XU1VEOEFhaXFGZTN0VFp0ZjNEY2pPcTlya2N4TFIzeUxFczkxaGhvTktYSEJSbU41cFpTSHlWMVFjeUJDaGVoOEFMRTh2MFpCaS1BODc5c3ZPcFd0YXhldFNyQnZQSlE?oc=5",
-      "published": "2026-11-09T08:00:00+00:00",
-      "dateLabel": "09 Nov 2026",
-      "lang": "ml",
-      "area": "North Paravur",
       "thumb": ""
     },
     {
@@ -367,29 +387,19 @@
       "lang": "en",
       "area": "Muziris",
       "thumb": ""
-    },
-    {
-      "title": "Ambathodu bridge to end Ezhikkara's wait for a 'link'",
-      "source": "The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWFR4S1A4bG9fY0hRU2NyWVp6ejc3Unc5eFdlZERFbGtLSkRtOGwtNWxjSkR6R0J1VXFuemg4U1lIeE9TLWpQbjFOOTVGcEFTU3BqYmhjY0laeTFGMjZ5aTF6eXVYQ3pJZzZ0NnZSZ1F6aEtPWUt4cUdCQzRSbDhlYzNKNGhycG5tdGk4dTByRE5wODVTUU9EWGdrZGJwZ1pIX3FhZWloTzJGVjNR0gG6AUFVX3lxTE5LbHhKR2ZtRGtHYlRuWWNMN0dtQ3hQcG95N1NTUVBrbVczRzU4TFZ2aFlueFNTU3Z3M0F5WGJiaHJXUTVXaEdkR0FiMktqSk5UakZaYVpJc0p1ZEV2QUdxaFRFSGVBS3gtS3FBY2NFbTZTYWpOSjlBRmlqWmo3SGhNSTB1dGc5aHV1enUwZEdycy1ZbHNpOWpseGdlSWJDSHk2ZWpsZEcwVk1GTTFFZllUd2VPbDBtbHBxdw?oc=5",
-      "published": "2026-10-05T07:00:00+00:00",
-      "dateLabel": "05 Oct 2026",
-      "lang": "en",
-      "area": "Ezhikkara",
-      "thumb": ""
-    },
-    {
-      "title": "Muziris to be made international heritage tourism destination, says Satheesan",
-      "source": "The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMFlGSXRaVFVveXMzUldjOXJhbEtWZ3Q3aG1PZExTdnF3Tl9qTGZPSFl5bGtKNG1Wamdjd09qdW1oa3hFMXY0MTNnaURrRV9YOWNibUFKYUZfaWFSbmhHQXhuQm1CU0F5UVViNndYeEZuQ010TkdlZ1AzRUhCbk1DYWZqN1FtVTlIT0w4V20ya0cxX1VNakxPVFNRYTVhMDdrRW1Cck11QW92VDZUemJjdUlKV3BWOXo0SEw2VDBFZUo3MVFGdGE0VzFMN3dGYkpkRkFiQk1faUJSUdIB4AFBVV95cUxNM2lXOFc0WXFtTTNTeVBseGR2eS1hVl9DMFUwMUd5SW5wdkN2NVdWZlpHVHJmSnlQbDlCMXRwNDhHdEZEeVh4VTFMWjNmcklYZ2RHeEk2NHd6U1N2dHlhd252Y3J5cmNBV2JvZ3NVMmNqT2l0MGk1TUZucFM1Vm5Xb2h5M2RlTjJybmZOaC1ERFJUbWdsT1RsNURXbWFTU2Jia1FVel9RQnd1bEdMd1VWLTRCaWI3Y1ZvYmFURXd6WHRUTDlhTU41d1B4TDgwLV84dmR0YjhmMGJXbjVQUXRZZg?oc=5",
-      "published": "2026-10-05T07:00:00+00:00",
-      "dateLabel": "05 Oct 2026",
-      "lang": "en",
-      "area": "Muziris",
-      "thumb": ""
     }
   ],
   "nh66Items": [
+    {
+      "title": "പുതിയ തൂണുകൾ വരും വലിയപണിക്കൻ തുരുത്ത്-മൂത്തകുന്നം പാലത്തിന്റെ അപാകം തീരും | മൂത്തകുന്നം പാലം: താഴ്ന്ന തൂൺ ബലപ്പെടുത്താൻ പുതിയ പൈലിങ് തുടങ്ങി",
+      "source": "Mathrubhumi",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUUlJVXh0WlRKeEZoel9BUnNpeHpwQ2ZUS3EzdjdzWFk0amZ0c1BXV0lQbDhIRnV2ZW5najBQYUlwOHNTNGNSVjFKcEctdmVyaGZYZGV3Y3IzeGpIb0l2b0VVMDNaWmJyNFZaamd2MjZwb2ZOSnI1bVg2OVkzcWRZYnRzVTNNa1libEdLLXQwVlFELUgxcTlZRGUySVFrUUF0aDln0gGoAUFVX3lxTFBKci1IV0hqV1hHRjhNdGNpVVkwM1l2ZXlhaVVSTDNVbTI1YXBoNTJwM2ZsVmRrVjR4QmNISmtIRDRzWkNsU2dNRWtiV3otWXlPOEZjQ19wTHIxNm1fQmJTcnpyZG5ieERjMm5tVnBrdG9uRm5HdV84WVp3eDBuV1NNNG1DYkg4UElROVh1bWkwSFkzWnl6dElRX3ExYTRnZnR2YU9raFd5NA?oc=5",
+      "published": "2026-12-11T16:48:11+00:00",
+      "dateLabel": "11 Dec 2026",
+      "lang": "ml",
+      "area": "Moothakunnam",
+      "thumb": ""
+    },
     {
       "title": "ദേശീയപാതയിൽ മൂന്നാംകല്ലിനു തെക്കുഭാഗത്തേക്ക് സർവീസ് റോഡ് അടച്ചു | ദേശീയപാത 66: മൂന്നാംകല്ലിൽ സർവീസ് റോഡ് അടച്ചു; ജനങ്ങൾ ദുരിതത്തിൽ",
       "source": "Mathrubhumi",
@@ -441,26 +451,6 @@
       "thumb": ""
     },
     {
-      "title": "ദേശീയപാത 66-ൽ, നിർമാണജോലികൾ നടക്കുന്ന ഭാഗത്ത് അപകടം പതിവാകുന്നു",
-      "source": "Mathrubhumi",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmkyTDZrSlhHNFBKeHhuVzZpSzg4QzdHdV9qRFcxWjY0d3R1YWRRRk5saG1OMmxBTTNkcEtyMXVsdEZUVTJrUl84b2ZEQ1o2eWRJZ0dXMmtmY2pnVUw4SE5aLVhCM0YwQWJHT2dKN0FwU2J3SDhjZW5JdVBUeE9CeXNoWjJCTkpXODdoSDZZRHRLdGZveDIyZDh3aGpnbUk0WnfSAacBQVVfeXFMUExVTHhrakE4Nk1FY0RqQWZCb3hnVG5PZU9hVVRwQzBObFM4dFd0cTNqY1NBS25LdmtKanc5ajhaNXVQdU5DUGVLdDVoTTJLY0cySEZzMjNQaGVJLTFrN01FbnRHVE1yQllYbS1XUWZ0ZFp4cUxFSDRaOTlCem42MmZad1kyWVREUzZKQ2RrYTV4UEZjcXJmMVlySTEySHV4bHhhY3Z2OW8?oc=5",
-      "published": "2026-12-02T17:02:38+00:00",
-      "dateLabel": "02 Dec 2026",
-      "lang": "ml",
-      "area": "NH-66 Corridor",
-      "thumb": ""
-    },
-    {
-      "title": "കുടിവെള്ളക്കുഴൽ പൊട്ടിക്കുന്നത--ിൽ പ്രതിഷേധം",
-      "source": "Deshabhimani",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMS1FU3FPR1dMRFJuTUVaeFJXQ2kwTWRhMXpPU3EzOVVCZGZKWUJMNHprM1hWcmRqXzhzN0NvV0VGSnM4QjMxVjlyUFE1cVI4LUFEZEpJbnc0ZzNKSzFuMmp1Z185TWdKV2lTeUxWbndic3JkLXZ3OUdwTENjV2x2OGhsNVhrSm5lZFBaeEhOUE5BcjdReEJxTUtPZUJMWk0wVlZGYURxQVpfWml0QnBFMA?oc=5",
-      "published": "2026-11-21T08:00:00+00:00",
-      "dateLabel": "21 Nov 2026",
-      "lang": "ml",
-      "area": "NH-66 Corridor",
-      "thumb": ""
-    },
-    {
       "title": "Kochi Elevated Highway DPR Study to Restart on NH 66",
       "source": "Urban Acres",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcVViODBRbml2cmZsZV8xUGVsUlR4RG5UR1hHSm5fdWstQkRLeGRVOWRLbDhQemQwRXdpSUY4VmJDb2F3aFVOTnBSSWhxUG84WWtjaURqVnVaNV82UTlxNkluVHBpdmEtNTIteXNCX0xxc1ZQWjF4NE1ZZnZIVWdwQTBXRkFFYXNuQ3JUWjRjQ2ZmNkh5dHlOeE5B?oc=5",
@@ -504,6 +494,16 @@
       "title": "10 വരിപ്പാതയില്‍ നിന്ന് നേരെ നാലുവരി പാതയിലേക്ക്; ഇടപ്പള്ളി-അരൂര്‍ ബൈപ്പാസില്‍ ബ്ലോക്ക് കൂടും",
       "source": "Oneindia Malayalam",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUndJU3MxTmR2MUdKNzQzYVBkX242OURHNDZTY2hhSXZuSUp0VThRZ1AySXFPZGRDU0pVYmhHQnBkUjRCTGVyWjd5SFlzNm9QcG9TRDdVSU1hdzJXZ0p1aHJ0U1BEMVpKVTU3WnpWb3kzNU9mVVZaZHlhSXh4V2U1ZnRjRGEtQ1dDbU9RSnNyMDBLeW5UVEN1RGMwRVBQakdxYXZnQmlSeGF2bWVOR2xKVm16Qkl1dk5xZFY4aVdEMnR1YXVRZEtaOTFwemQ3TGozUks3MmNDSDk1MWxJdTVSSm54bUtVLXJUQmc?oc=5",
+      "published": "2026-10-24T07:00:00+00:00",
+      "dateLabel": "24 Oct 2026",
+      "lang": "ml",
+      "area": "NH-66 Corridor",
+      "thumb": ""
+    },
+    {
+      "title": "ദേശീയപാത അധികൃതർ സ്ഥലം സന്ദർശിച്ചു",
+      "source": "Deshabhimani",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oaXNkSVI3VTFsMzcyUm9BY2V6NEF6WjEwRWwwaTYxUnpSYVF5czgzeFRROTdXbjBkdnJUdXB3R2VkS1BhLTY2ZnA3YjVodWsxcjZCQlduOUlFcFNGOWxFT0ZaR2FhYTkzdTM5Sg?oc=5",
       "published": "2026-10-24T07:00:00+00:00",
       "dateLabel": "24 Oct 2026",
       "lang": "ml",
@@ -643,16 +643,6 @@
       "thumb": ""
     },
     {
-      "title": "ഉത്സവം തിടമ്പേറ്റി; പൂരം പുരുഷാരമാക്കി ചെറായി",
-      "source": "Manorama Online",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTFByR2JfUkYtQVd6cXVwaE4waGM5SlRxTXBBZlJNWlVoTmZnclNLSlR1a0RIay1rVlVWWnNoWWhUUXAxQjdqRHExeWVEVVpOMzd0YXdpei1HQkNyUkYzMkExTVlBSXZYd3piZmFkWS1QQ0toelYwMThaRW1VQWpsUHJQbmdid0Y0aXREUV9VZEFtSkpReWJwSGtR?oc=5",
-      "published": "2025-02-13T08:00:00+00:00",
-      "dateLabel": "13 Feb 2025",
-      "lang": "ml",
-      "area": "Cherai",
-      "thumb": ""
-    },
-    {
       "title": "ചെറായി ഉത്സവം 4ന്‌ തുടങ്ങും; ദർശനം മേൽവസ്ത്രം ധരിച്ച്‌",
       "source": "Deshabhimani",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJeFl4Z3JTTTNwSHJqdm9xUmNJQ1VHNGRMbzNSNU0zeVRDRTZIWTlMSzVhSmlJSm1IZTdjWVdTd1g0b01jVm1iYUJDdlpDTjBoMW5UM2E5RUcwV29aRUx2Qndyc1Nod3RpS3pTZTQwbDhiS1prVXBuTU1Dcw?oc=5",
@@ -670,6 +660,16 @@
       "dateLabel": "17 Jan 2025",
       "lang": "en",
       "area": "Chendamangalam",
+      "thumb": ""
+    },
+    {
+      "title": "അമ്പലപ്പുഴ, ആലങ്ങാട് സംഘങ്ങൾ എത്തി; പ്രസിദ്ധമായ എരുമേലി പേട്ടതുള്ളൽ നാളെ; മകരവിളക്കിന് നാല് നാൾ",
+      "source": "Samayam Malayalam",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcnIzYzY2RHBDSzE2dzNhQ2QzSlJOUWNyU21SZ2todzMzVEZhT2ZmVlhoX3BValhURzFKWlZJZFN5NlhOZGVSWE5tenotVlFpUTBGVUVNM3ItbE56Tm5DV055aDAyYUtiWkdYMTdnSEU3RHgwTTcxQ05sLWlTLVN5b0FsQWZJcXQ2bjVLRFhxeG5HZUg3dW1kbndXeFRvdkMzbjRMSVROeFVqU1FHZjlzMHJ0RTFBY1diZGREQkdsblRzSWJZRWlOQXloSnJkblY4RkIwX3ByZl9uS3ZYTkFYeUl3a1l2UFHSAewBQVVfeXFMTzJRcWl4aDVPYnYyZmtDdUdtM1l4RDRmakpRMFRDMV9FTk5Xbjl0d295Y0l5R25iVGlnWmVFeGFBTk9xV3JhckZOaFgzUmtqSHhEU04xSVNhcFZYSXdwdjJ4Um1sSVhKUC11U0t2WThfd2FFRmFFZWJTNzNkOGpWdVBubVpOLTZYd0tyV2hKNkQ2MW9SNUZxdGRkQmIxQnNMVlFCS2xLQmRRMTRTakxIekQ3Y08zR1EtMVhzYXJSVlFBUGJLOWE3Mk12Zkl6aFdtSWNYcHdNY1RZb3NtQl9TY0pjNzl3ekpUYXNtNW8?oc=5",
+      "published": "2025-01-10T08:00:00+00:00",
+      "dateLabel": "10 Jan 2025",
+      "lang": "ml",
+      "area": "Alangad",
       "thumb": ""
     }
   ]
