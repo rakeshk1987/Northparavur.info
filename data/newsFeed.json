@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:43:37.720736+00:00",
+  "updatedAt": "2026-12-17T21:55:41.437510+00:00",
   "areas": [
     "North Paravur",
     "Paravur",
@@ -159,6 +159,16 @@
       "thumb": ""
     },
     {
+      "title": "Hourly Weather Forecast for Poonjar Vadakkekara",
+      "source": "SpaceRef",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGFmSWY0X3NTZ0prZGl0ZS1ZT3h0ZUdGYzAtaklfSHRuT3g2MXcwZVh3elBwQnZyS2J1ZlZXeF9DMWZyeWpPNFBJY1dwN0FZMXFwVUxmX1BXNHFIUks0R255VWZrdTNRVnJRVnhQQ0hNLWZrVzY1V0NJTXg2c0dabFlHeUZfeldsSVZjT3BB?oc=5",
+      "published": "2026-12-10T21:10:47+00:00",
+      "dateLabel": "10 Dec 2026",
+      "lang": "en",
+      "area": "Vadakkekara",
+      "thumb": ""
+    },
+    {
       "title": "കൂനമ്മാവ് മാർക്കറ്റിലെ അടിപ്പാത നിർമാണം വീണ്ടും തടഞ്ഞു | കൂനമ്മാവ് മാർക്കറ്റിലെ അടിപ്പാത നിർമാണം വീണ്ടും തടഞ്ഞ് സമരസമിതി",
       "source": "Mathrubhumi",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSUdUb0VYaThFN1ZPUUpoOFc3SVZVX0o1VlkzQUpiYmY4RVV4TW5pMVNqc05wc09uOWtkeG5MSFB0VHowNExEWmFlNnFwY1lYQVZpV0ZaNTc4X3hFOU1MR3ByN0tMYzdhSEI1bEFSZFZuem9JajQ1ZTlKV1lIU1pqRWotNzdwbzFvV3ZIbjlkWHg1SFRNdnAxeV93SlZGUUVUWVhIbl9rS05MMVZyY2lTZDMyQWNRckNkOFNFVzdFRHY2ekHSAcgBQVVfeXFMT3cycG94OWE5U205RnFtUXJ0MFl2MzBYUFpXVjRFcXpWU1JybElINEt0aUI4NUdiYVJ5M2NrcXBPUEdBbURHeFE5TElpQ0ZObnlLOVAyMHBvLUo5R0M2Y0xNVGx2Z3hUUkFEWmJYaWN6YzNlcHRtMFJybDlCZ2I5MVQ4dlFfa210Y3p1UnNYdzFHZ2xuOVh5Mm1PUWpjemFVNTRPcmJtZXJ6YWRCb3ZPTmF2VEF3MzBBbkozbU9XVkRiblFHYjZHY20?oc=5",
@@ -166,16 +176,6 @@
       "dateLabel": "10 Dec 2026",
       "lang": "ml",
       "area": "Koonammavu",
-      "thumb": ""
-    },
-    {
-      "title": "ചെറായി ടൂറിസം മേള ലോഗോ പ്രകാശനം - LOCAL - ERNAKULAM",
-      "source": "Kerala Kaumudi",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GX1NuRUlKZ1FMZEZWcm9USHlja1oyZW9OZ25QX1dCTkRGemUwSlJSbjM0eG1kdzBjS015MkFGMnhjT2RyUTJ0VUlYb0J1NzFVMnNEWjlFTUh2Um15QXFwNFhkYUdUY0NBZW5QT3Rfejd5cnlHSzBEaXZQV3R1NHc?oc=5",
-      "published": "2026-12-09T18:39:00+00:00",
-      "dateLabel": "09 Dec 2026",
-      "lang": "ml",
-      "area": "Cherai",
       "thumb": ""
     },
     {
@@ -206,6 +206,16 @@
       "dateLabel": "01 Dec 2026",
       "lang": "ml",
       "area": "Munambam",
+      "thumb": ""
+    },
+    {
+      "title": "മഴയിൽ ചെങ്കല്ല് കുത്തിയൊലിച്ചെത്തി ചിറ്റാറ്റുകര അടിപ്പാതയിൽ ഗതാഗതം തടസ്സപ്പെട്ടു",
+      "source": "Mathrubhumi",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRndlNmdZdjZfRmZnYlk5dWdjWFVDNmNOb1hXR0VHSVd0aW91ZmloZlZ4N3FDZU9GQktxdlhFTldBV0FVX2hRY2VsRDQwb3NwNC1aS0hHaGZYQktKR3lWVlZ3TmJQT0dvb2REQUt6Um52WkxBZFJWSzBscm8wOXpvUXRfZWJaOTh4N0VYRGs5WmxDMmRSSEtsZ19ocHE2TjRTMUJMMHhxQ2V0TTlCNDdrMNIBtgFBVV95cUxQOERfX0RwOEVGRms4ZEJGU1ZHMUlEV2JuNnFTQ2dNRldTYTVkdFBsSENRZWYwa1V0VXlJdGlpNjZDZF8wMExGQUFMRVdKa1B3cTlheDFwRUhqUzV6SjR2ZTVrNk92Rld0MHBhTTh4S2JJSy1TTHNiczNxQzlzckJWVXJmWTlIMVRoTjVrTUU3V2I5TGxIaUxKWTVoMUxHSnVfUnBSc2NfS1pabDlpYV9DQWRfbFRGUQ?oc=5",
+      "published": "2026-11-29T08:00:00+00:00",
+      "dateLabel": "29 Nov 2026",
+      "lang": "ml",
+      "area": "Chittattukara",
       "thumb": ""
     },
     {
@@ -279,9 +289,9 @@
       "thumb": ""
     },
     {
-      "title": "After nod for Aluva plant, Kerala Water Authority reconsidering its pilot 10 MLD desalination project at Munambam",
-      "source": "The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRHdhd3dYdU45ZnlZclNYNWpTcVFtNTNMeWkwX28xdlpVRFZJTHAxNTh6VmVhMjRVMVgwLVExYlYzeWliWTF0SGVtb1lHaDZQazJrT19OX3czdVBOZFdWTTBpbVo2Q29JQlV0N2lHS3BoQWZVMzU3dlA0NmhlYkdSTm9HdUVUOTloREpkaVZaanJOcTdKU0xNWHFyVm9qVEdQMTdCeVhDWDZSSjVXZFJfaFJWSmxVSUc0NFBKR1h6TGZGYXp3TlltZmY1d3FDLU1hdmNqTjhSRTdvdmhRNzNEalFLNlJXQXlPWU9hdHpKUXY1MlFmeVdrc0p5bmQtSTgyRkI3MDNjc1dId9IBkAJBVV95cUxQdklQV0hrV1NEcV9lU0hINDdDM29FVTlxYnJGVHI5M285MnA2VFVaZGgzZ0c2dTRzSDhiMGc2UHRERHppZG9nN3VPeVB2cDlmOFdLN0psU2RncDR6TVAzVHVJa3ZqS2xwdVNmZzZNSmd1MXNsaFBLel9KTGtGRkdwZm5WTEVIVUkzazBMTFktNjJscm9ScG8tVkR6N2hPLUtkSnNnSy1UT2oyNVlxWm5fZk5wZV8weUZBd1h6TjUxZzhMR2dhUWlKTDdVUzJOXzBCZEIwdTZQdmNTLVFvbTQ0VzB3RXQyT25iM0Y1ZUFhUWFFS0hZb0gyNTNCWURNclhZamhYMWM1a2VQT1VWSlNvRg?oc=5",
+      "title": "Waqf land row: Are Munambam residents being taken for a ride?",
+      "source": "Deccan Herald",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMF9kdG55WHd2MXV2WE00QnhURXJPMEZYcDJtMExwMjIzdkJTWXF4MktyakFMU1BsYmtWM0lyT1lDMXVwTFFDTUV3TkNZa1NFS2w2V3R0NmE5M3d0V1Vkelh0ZXdvVTFJeG04R3NobVdueE1rRFlvOC1VMFFCcVNMTEtCN3VjX0cyS1JxcUlqNVV5dVRiODdSeDNLeWowd1dvWVBRUWozelA1YlRuX3Vz0gG8AUFVX3lxTE1wbXhqMFlaN0h4NS1LbDVjVE96X09qNHBfamlZM1BPNkJTY3hNd1BVaFdIcHJ3YjJQVVF2ZjhyUF9JM094X0UxWmhnLTlnTTMzQllVM25lWE42SGI3aTdyRExNV0VjZnBRYzJCNjZvSklFbE9Lek5iU05Eb0hMMVdiOHEwYUVidDNRalNURlRhWUJqZ0paYmMtMXhwcWZCaXJQSzI1UFRoUW01VV9LZU5ZY1lyZlNNZEpzZTlw?oc=5",
       "published": "2026-10-22T07:00:00+00:00",
       "dateLabel": "22 Oct 2026",
       "lang": "en",
@@ -289,9 +299,9 @@
       "thumb": ""
     },
     {
-      "title": "Waqf land row: Are Munambam residents being taken for a ride?",
-      "source": "Deccan Herald",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMF9kdG55WHd2MXV2WE00QnhURXJPMEZYcDJtMExwMjIzdkJTWXF4MktyakFMU1BsYmtWM0lyT1lDMXVwTFFDTUV3TkNZa1NFS2w2V3R0NmE5M3d0V1Vkelh0ZXdvVTFJeG04R3NobVdueE1rRFlvOC1VMFFCcVNMTEtCN3VjX0cyS1JxcUlqNVV5dVRiODdSeDNLeWowd1dvWVBRUWozelA1YlRuX3Vz0gG8AUFVX3lxTE1wbXhqMFlaN0h4NS1LbDVjVE96X09qNHBfamlZM1BPNkJTY3hNd1BVaFdIcHJ3YjJQVVF2ZjhyUF9JM094X0UxWmhnLTlnTTMzQllVM25lWE42SGI3aTdyRExNV0VjZnBRYzJCNjZvSklFbE9Lek5iU05Eb0hMMVdiOHEwYUVidDNRalNURlRhWUJqZ0paYmMtMXhwcWZCaXJQSzI1UFRoUW01VV9LZU5ZY1lyZlNNZEpzZTlw?oc=5",
+      "title": "After nod for Aluva plant, Kerala Water Authority reconsidering its pilot 10 MLD desalination project at Munambam",
+      "source": "The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRHdhd3dYdU45ZnlZclNYNWpTcVFtNTNMeWkwX28xdlpVRFZJTHAxNTh6VmVhMjRVMVgwLVExYlYzeWliWTF0SGVtb1lHaDZQazJrT19OX3czdVBOZFdWTTBpbVo2Q29JQlV0N2lHS3BoQWZVMzU3dlA0NmhlYkdSTm9HdUVUOTloREpkaVZaanJOcTdKU0xNWHFyVm9qVEdQMTdCeVhDWDZSSjVXZFJfaFJWSmxVSUc0NFBKR1h6TGZGYXp3TlltZmY1d3FDLU1hdmNqTjhSRTdvdmhRNzNEalFLNlJXQXlPWU9hdHpKUXY1MlFmeVdrc0p5bmQtSTgyRkI3MDNjc1dId9IBkAJBVV95cUxQdklQV0hrV1NEcV9lU0hINDdDM29FVTlxYnJGVHI5M285MnA2VFVaZGgzZ0c2dTRzSDhiMGc2UHRERHppZG9nN3VPeVB2cDlmOFdLN0psU2RncDR6TVAzVHVJa3ZqS2xwdVNmZzZNSmd1MXNsaFBLel9KTGtGRkdwZm5WTEVIVUkzazBMTFktNjJscm9ScG8tVkR6N2hPLUtkSnNnSy1UT2oyNVlxWm5fZk5wZV8weUZBd1h6TjUxZzhMR2dhUWlKTDdVUzJOXzBCZEIwdTZQdmNTLVFvbTQ0VzB3RXQyT25iM0Y1ZUFhUWFFS0hZb0gyNTNCWURNclhZamhYMWM1a2VQT1VWSlNvRg?oc=5",
       "published": "2026-10-22T07:00:00+00:00",
       "dateLabel": "22 Oct 2026",
       "lang": "en",
@@ -377,16 +387,6 @@
       "lang": "en",
       "area": "Muziris",
       "thumb": ""
-    },
-    {
-      "title": "Ambathodu bridge to end Ezhikkara's wait for a 'link'",
-      "source": "The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWFR4S1A4bG9fY0hRU2NyWVp6ejc3Unc5eFdlZERFbGtLSkRtOGwtNWxjSkR6R0J1VXFuemg4U1lIeE9TLWpQbjFOOTVGcEFTU3BqYmhjY0laeTFGMjZ5aTF6eXVYQ3pJZzZ0NnZSZ1F6aEtPWUt4cUdCQzRSbDhlYzNKNGhycG5tdGk4dTByRE5wODVTUU9EWGdrZGJwZ1pIX3FhZWloTzJGVjNR0gG6AUFVX3lxTE5LbHhKR2ZtRGtHYlRuWWNMN0dtQ3hQcG95N1NTUVBrbVczRzU4TFZ2aFlueFNTU3Z3M0F5WGJiaHJXUTVXaEdkR0FiMktqSk5UakZaYVpJc0p1ZEV2QUdxaFRFSGVBS3gtS3FBY2NFbTZTYWpOSjlBRmlqWmo3SGhNSTB1dGc5aHV1enUwZEdycy1ZbHNpOWpseGdlSWJDSHk2ZWpsZEcwVk1GTTFFZllUd2VPbDBtbHBxdw?oc=5",
-      "published": "2026-10-05T07:00:00+00:00",
-      "dateLabel": "05 Oct 2026",
-      "lang": "en",
-      "area": "Ezhikkara",
-      "thumb": ""
     }
   ],
   "nh66Items": [
@@ -464,9 +464,19 @@
       "title": "Revamp of RoBs, bridges on Edappally-Aroor NH 66 corridor planned",
       "source": "The Times of India",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaWJzcFRpcDhkQ0Uzb2JhX3dxSDNfMDBlVy1CSzVrUW9jSTJrVmhMMkUya2l1UGxjSXZjeDE1UURySTB1cXBIN193VE52OW9sUmlabDA1UXY2MkN3Nm5OajVVb0szVHl1LXVDbTFBcVRWS29YY1FJQllDMVVMSVc2YjUxVHlIYUZKdlMzenBfbks4d21hVjVTZ240Y0VveUsybklqbnBGclAzQlFkZERUQVVab290MXFheXRvTVRuZmFUZHp6dTZvUnR1Vkp6eGtGRFVJ0gHYAUFVX3lxTE01NFNIMEJQNkRTR1ZuQnYyN2dSTWVRRmRSR05zS1pCTXlGSGRGZXZPaEdBMERPYm9MSHJVTC1BVW5wc2c2NHRoRXBzcnV4R2lBZ3oyTFEtZkUyeUcwb2NNUHg0ZUtMaVcyS3l3TUM0bUtQdng3d2ZPX1lWYldKV0pxV0pDLUdtZnRITUtGb24yV3phNnpQMng2c3VoZXZ6RTVpM25jODBVNDFidFJiYjZFWk41Yk9MSEZyQzRVUGw4SjY4VXVFR0YyZUdHX3RZU2lMRzZrLTRHUA?oc=5",
-      "published": "2026-12-09T01:21:00+00:00",
+      "published": "2026-12-09T08:00:00+00:00",
       "dateLabel": "09 Dec 2026",
       "lang": "en",
+      "area": "NH-66 Corridor",
+      "thumb": ""
+    },
+    {
+      "title": "ദേശീയപാത 66 ആറുവരി: 84% പണി കഴിഞ്ഞു, പൂർണമാകാൻ 2028 വരെ കാക്കണം",
+      "source": "Metro Journal Online",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeE9fc1A4Y2JxRVlMa0xSU1I4UHNsbjg0V3BEek5lSjRBazNDM3RWV1BZT1RJdzNKbHVqX3BydFFNcXRuZWhjeGdJclNjX3dKaXpNYUNzUU5GZWFpTmpiY09MbXZEbWw1bjJVSGNRdFI3cnRoeXphUjF5c0pKazZ3NnNBNEJnVTRxT3fSAY8BQVVfeXFMTkZDck1JeUlRQV9nSDBlRTNCdWlRVkJtNVN5OGV0VkxoTW12TlBORC1xMy16T1JVT1JfMGhXNnpSblBoUjFwRUJpWjdKV2E5MjcwZ01kVmdwQjMwX1RIb3pGY3hiUmpQVEtSN29lcVZWT3BQZE5oRmVha3VfRFkxeUpJWjI3VERSMXlWVjdRc1k?oc=5",
+      "published": "2026-12-06T08:00:00+00:00",
+      "dateLabel": "06 Dec 2026",
+      "lang": "ml",
       "area": "NH-66 Corridor",
       "thumb": ""
     },
@@ -497,16 +507,6 @@
       "published": "2026-11-21T08:00:00+00:00",
       "dateLabel": "21 Nov 2026",
       "lang": "ml",
-      "area": "NH-66 Corridor",
-      "thumb": ""
-    },
-    {
-      "title": "NH 66 stuck in slow lane in Keralam as new flyovers, underpasses await orders",
-      "source": "Onmanorama",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY2xWeEVtQVZsNktxTmhvVXZwSDdGVG5qQkIwWXF1YXlRa0dUZUtLMlJVdV9LTUxEaDNlckZ0ZzRLeWIxLWFheDJmak90Z280OF9EMm90QXBEbnhMbXZvdHRtX3VBMFhXMnZBN213RVV5UWotc3pFQVhfWkd4R3BBeFFEaXRXUkl5eWJVdl9ocTg1T1Y4WFVIbTI0SXR4WE5vUDJWaWY2NVQxSHdOQUF0QXIxaDFOSi0yMmFjNmFfSFFUVi13WFRRS0h0aVVqcGI5eXFoWQ?oc=5",
-      "published": "2026-11-09T08:00:00+00:00",
-      "dateLabel": "09 Nov 2026",
-      "lang": "en",
       "area": "NH-66 Corridor",
       "thumb": ""
     }
