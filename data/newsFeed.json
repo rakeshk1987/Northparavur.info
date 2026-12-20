@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:30:30.269516+00:00",
+  "updatedAt": "2026-12-20T11:52:52.659875+00:00",
   "areas": [
     "North Paravur",
     "Paravur",
@@ -96,6 +96,16 @@
       "dateLabel": "15 Dec 2026",
       "lang": "ml",
       "area": "Cherai",
+      "thumb": ""
+    },
+    {
+      "title": "ദേശീയപാത 66: ഇടപ്പള്ളി–മൂത്തകുന്നം റീച്ച് നിർമ്മാണം വീണ്ടും വൈകുന്നു,കുരുക്ക് എന്ന് അഴിയും?",
+      "source": "Oneindia Malayalam",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdUFjVE1QUUNfLVoxNG9EVXVwcEYwMjBlaHRpRURjYXBjYVB3cVhoRnI4ZUJoX05UZjJyYjFneDdJR1p4OXoxckdHdlAzNDZLVWxrM1NsTnJ1Y1VwYnFLMFo4bW1pN3B6dzY2Vks5a3JxRXdmd2xPNk11cnhxNmxxMV9aWlVrVWdndTFyVGI0TWNaUGUweGhTMF9hajhBQmVnMVBNWk5FVUx4azdKejA3MEI0Rnpic2pmcE5rVVVmMEtEbDgtRGRDX0cxMVd3QWk1Sl9TeU83MVk5QUhwMElFRmdTM0xuM0h0?oc=5",
+      "published": "2026-12-13T18:07:35+00:00",
+      "dateLabel": "13 Dec 2026",
+      "lang": "ml",
+      "area": "Moothakunnam",
       "thumb": ""
     },
     {
@@ -199,16 +209,6 @@
       "thumb": ""
     },
     {
-      "title": "ഇഴഞ്ഞ് ഇടപ്പള്ളി–മൂത്തകുന്നം ദേശീയപാത നിർമാണം",
-      "source": "Deshabhimani",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVk96bmk3Yk5qcDhhdXoxZ2Y3T2NBVW43UUJsWjdrSldkcVZpV0NQX3JqWDJQeU9IODY3SWZockpyNUZKZ3lBdEZ5UXRaNzRSTzJkdE11amVpZ1ZPaEZWem9DWWNXZTlhdXZzM0xOYmxWMkFSN2NKRmRmOEk1ZnVSZnhiNUtrZ2xqeGFR?oc=5",
-      "published": "2026-12-07T21:17:32+00:00",
-      "dateLabel": "07 Dec 2026",
-      "lang": "ml",
-      "area": "Moothakunnam",
-      "thumb": ""
-    },
-    {
       "title": "Migratory birds return to revived Eloor paddy fields in Kochi",
       "source": "Onmanorama",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVUhBLTIzeFktNENsNGQtUDJfdmx6ODd2bnBrWXp1eGpINk5LU0YyVzRURjJJVlFhV2ZIcHFfTENjd05scl9ucFdJR2toSnMxSDlRdngwVkptTGhhRXdpaHZTN3BlYjVERTJHWWVwQjdFclVJNnJPZ0VVMDdKbTVuSVdfaHI0Tkw5VXJzcXAtMWduMnVDZWh3M0gtdTc?oc=5",
@@ -236,16 +236,6 @@
       "dateLabel": "20 Nov 2026",
       "lang": "en",
       "area": "North Paravur",
-      "thumb": ""
-    },
-    {
-      "title": "Karumalloor’s Pokkali Fields Lie Abandoned Again",
-      "source": "urbanacres.in",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYU9GMUp2aFB4dEtiS3NOVzhNd0I1Q3BuQWlPMnU1Sl9zdU1Va2JjdjBKMHQxMF90aG1uYXMyZVJ1TkF0QlVEYlNhNXdlZU5QWjB5VEM3Y0o5d29RckZVNlJ6RmpSYU9DZGtJTnF6VXE0b0xVa0VsenBnN0pRamFBM3Y5Mkx6YW1VT0ZxTFNsRnU0cTkyV25RSVdzMFd2eXNYWU91LW9RNVhiUEZEdEs0?oc=5",
-      "published": "2026-11-19T22:38:04+00:00",
-      "dateLabel": "19 Nov 2026",
-      "lang": "en",
-      "area": "Karumalloor",
       "thumb": ""
     },
     {
@@ -387,6 +377,16 @@
       "lang": "en",
       "area": "North Paravur",
       "thumb": ""
+    },
+    {
+      "title": "Muziris to be developed as international heritage tourism destination",
+      "source": "Kerala Tourism",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DWG96MVhrSnl2UXZtY3lRWmZ3NWR6NnRJMGVsUlV2OW0yRzZRSnU2N2hEcHZ2N1RjSW5NM3l6NTE1Q0VsQkwtblNWMGl2SURYa2NidF96UU1wRWJwVW9BM2RMU19OWHQ0NHc?oc=5",
+      "published": "2026-10-06T08:23:37+00:00",
+      "dateLabel": "06 Oct 2026",
+      "lang": "en",
+      "area": "Muziris",
+      "thumb": ""
     }
   ],
   "nh66Items": [
@@ -408,6 +408,16 @@
       "dateLabel": "14 Dec 2026",
       "lang": "en",
       "area": "NH-66 Corridor",
+      "thumb": ""
+    },
+    {
+      "title": "ദേശീയപാത 66: ഇടപ്പള്ളി–മൂത്തകുന്നം റീച്ച് നിർമ്മാണം വീണ്ടും വൈകുന്നു,കുരുക്ക് എന്ന് അഴിയും?",
+      "source": "Oneindia Malayalam",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdUFjVE1QUUNfLVoxNG9EVXVwcEYwMjBlaHRpRURjYXBjYVB3cVhoRnI4ZUJoX05UZjJyYjFneDdJR1p4OXoxckdHdlAzNDZLVWxrM1NsTnJ1Y1VwYnFLMFo4bW1pN3B6dzY2Vks5a3JxRXdmd2xPNk11cnhxNmxxMV9aWlVrVWdndTFyVGI0TWNaUGUweGhTMF9hajhBQmVnMVBNWk5FVUx4azdKejA3MEI0Rnpic2pmcE5rVVVmMEtEbDgtRGRDX0cxMVd3QWk1Sl9TeU83MVk5QUhwMElFRmdTM0xuM0h0?oc=5",
+      "published": "2026-12-13T18:07:35+00:00",
+      "dateLabel": "13 Dec 2026",
+      "lang": "ml",
+      "area": "Moothakunnam",
       "thumb": ""
     },
     {
@@ -468,16 +478,6 @@
       "dateLabel": "07 Dec 2026",
       "lang": "ml",
       "area": "Moothakunnam",
-      "thumb": ""
-    },
-    {
-      "title": "ദേശീയപാത 66; ഈ 10 ഭാഗങ്ങൾ 2027 ൽ തുറക്കും..പൂർണമായും തുറക്കുന്നത് 2028ൽ",
-      "source": "Oneindia Malayalam",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZTFhUWZyME40Q0ZQTUcwWF9MMEswZGRkaTUwU3RaWV9RX0hxZ2ZweWFlRnVZczViOEhOem5qcHU5U3pOTm1Dc0xGOVJPVUxvU3pJeUlPQUJxLU9yTVdNVWpva0NaYkEzdmFCZVdybldLYjd1bGtjcnBWbDNKV2oxQjVLa21pWGFOLUQ2bUw2U3MyTXA5R3hNY1pqNVpDdFZ3dDBKNGZWb3Ntb0lMZTVvTnAwUUFWaDY1LWhLQ1VlNi1ZRm9EVzZkRGl4NzVaakF0a2NvSlhnMzV6Szl4WHZHRF9fNTNFQVk?oc=5",
-      "published": "2026-12-05T04:00:27+00:00",
-      "dateLabel": "05 Dec 2026",
-      "lang": "ml",
-      "area": "NH-66 Corridor",
       "thumb": ""
     },
     {
@@ -613,16 +613,6 @@
       "thumb": ""
     },
     {
-      "title": "65 years on, Cherai bridge still stands as Vypin’s gateway to the world",
-      "source": "Onmanorama",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjNaZURFMWVwZjNTUlJOTk41ZGpXQWhmbDBEb0VQckRKMW5wSm1TV3pSSlFRbTF6WVRNbUFpdlh4cWhSZ1RIdHBaNTk2bnNka2ZwQ3FkSzZNZWR0TTdhREdaZnI0SE1Jd1JNNkxKUTdxVHpIVHJtUzBJd1p1ZnliSm13c1BfMkRQQjVJZ2pjS2VBTzJGaXc?oc=5",
-      "published": "2025-10-01T07:00:00+00:00",
-      "dateLabel": "01 Oct 2025",
-      "lang": "en",
-      "area": "Cherai",
-      "thumb": ""
-    },
-    {
       "title": "Here's Why A Visit To Chendamangalam Is A Must While In Kerala",
       "source": "Outlook Traveller",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYTRqdXlOMmJIYll5bmtyMGdNWEJ1UXM3X2VoUlVTNFFFUDNfWXB2UkZsRUNmTG9fU2JYWUw4MEpuVzdCd0lPb25YckVEY2luYnZISW1MWVBaY0tqbGVsdlJMWXp2UHZZczJ1eGlzY1MxSGFQX2t6X3hDc2NuUVBzM1dEZUQ4XzczbWtBSDhVSmtRbnIzQm03UVFKOUVfSUxBUlY0dUZaYWFqMnPSAbgBQVVfeXFMT091TkNFOWJkMk9KSnR3dmU0M1F3QTFZcWRiN2dqeUpuQXFXenhjLW0yVnpyNnRpcmJMU1RYSWNJVnIweTJmTlNrU2FWX2k1VHRXTVRMRm1tUjFYRXVkXy1HUG1xZ2w4ak0zYWlkZUJiaVlsSlg5RTRsVHZFbUFsRHZKRE8wUUtjUmJZbWRIclF3OWdkZWRmNWdJZ3JVeWlQLVEtWVdOaUdDVHl6MkFnZGZxZTdvMkR5Vg?oc=5",
@@ -670,6 +660,16 @@
       "dateLabel": "10 Jan 2025",
       "lang": "ml",
       "area": "Alangad",
+      "thumb": ""
+    },
+    {
+      "title": "Muziris Heritage | #WalkDownMemoryLane | Kerala 365",
+      "source": "Kerala Tourism",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QVmVEYkVKOTY2RDg3YXNIdlJwaUVuS3NDWFpGSjdCbjZhTnhjWGdoV2t0RjNrR000UTkyWG9HWTM4S0JoYlpaUDJIR0xNN3JqMkRiQ0hKaE9qQ1BTWUJnc2l5dnVEQ2pKSHhfWFcwU0xtWDFY?oc=5",
+      "published": "2024-12-06T21:51:21+00:00",
+      "dateLabel": "06 Dec 2024",
+      "lang": "en",
+      "area": "Muziris",
       "thumb": ""
     }
   ]
