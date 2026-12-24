@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:35:38.196436+00:00",
+  "updatedAt": "2026-12-24T22:38:56.318984+00:00",
   "areas": [
     "North Paravur",
     "Paravur",
@@ -28,6 +28,16 @@
   ],
   "count": 36,
   "items": [
+    {
+      "title": "ചെറായി ബീച്ച് ടൂറിസം മേള തുടങ്ങി",
+      "source": "Deshabhimani",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZEwyczZ4d2RFUUI5SkNEdWdXZVA0cUx2V0djUmxCTGpBVzBEdncxdkZoeFVWWnRZS0loQUdERjZMTmtxbXA3OFJXa2lMQWNWM2MxVUM2OXY3aE1TdUcyUzlDaXctVWt2TERGeWVNX1BDYTJFVGZRbnk3c3NyQkJCMHpDMGh2QQ?oc=5",
+      "published": "2026-12-24T20:15:02+00:00",
+      "dateLabel": "24 Dec 2026",
+      "lang": "ml",
+      "area": "Cherai",
+      "thumb": ""
+    },
     {
       "title": "കൊച്ചിയിൽ പുതിയൊരു എലിവേറ്റഡ് ഹൈവേ ഉയരുമോ; ആവശ്യവുമായി ഏലൂർ നഗരസഭ, സർക്കാരിന് നിവേദനം",
       "source": "Samayam Malayalam",
@@ -206,16 +216,6 @@
       "dateLabel": "19 Dec 2026",
       "lang": "ml",
       "area": "Eloor",
-      "thumb": ""
-    },
-    {
-      "title": "ചേന്ദമംഗലം പഞ്ചായത്തിലെ കുടിവെള്ളക്ഷാമം: നിവേദനം നൽകി",
-      "source": "Deshabhimani",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUThNemRZV3k4RlQ4SG50aEZvdko0RHhvNWpSbVVLSjdMX1VFd0NVMUdVYzRwSjBlSmp3Yl9TdmFLR1pOU3ZLMHFEckd4Snd3T1g2b2pqMHFUcV9rNHczVE1teWhzQ1lVVHFxNnJOamREdkpUSTdfWlZXNlNyeXJJQmxSbEVMUTQ?oc=5",
-      "published": "2026-12-18T19:13:22+00:00",
-      "dateLabel": "18 Dec 2026",
-      "lang": "ml",
-      "area": "Chendamangalam",
       "thumb": ""
     },
     {
@@ -613,6 +613,16 @@
       "thumb": ""
     },
     {
+      "title": "A visitor's guide to the sixth edition of Kochi-Muziris Biennale",
+      "source": "Onmanorama",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRXJjMDdzZTR3b2hTbEVGNGo2WmtvNVpReDYwYmdaQTlRWXhZWUJNRklTVjc4dlBOWkJLLWh1aTZPVndkSlRndmpCZ0hJNDFQalE5bjZQSXlmdkJNTjhNZDBKMmlzb3FGejY2aEFxTFVoSmFSd3lJM3FoTVJXMG5OblFmS2c1SDVaWFNHbDFjejU5Ql84WE1vaFZBM29WSmxfaWhF?oc=5",
+      "published": "2026-01-15T08:00:00+00:00",
+      "dateLabel": "15 Jan 2026",
+      "lang": "en",
+      "area": "Muziris",
+      "thumb": ""
+    },
+    {
       "title": "The Sixth Kochi-Muziris Biennale Foregrounds Human Experience",
       "source": "Observer",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcVdpSHEzRm4wdDNxdlVCXzN6ZzJLNGtOWlROOU5IS1hPeXNIMDBWaVNETExLanR4QjZQZW12VENmcDhjR1RGTWlJMW5xSnEtRmlrTUk2U2lxeHgwcWstMlJDSl9tV2NxMFpxM3NrRlVxUjh1NFhuNUwzaV9oSF94RTkxRHd0MDlNal9SNUxlX1NBc3BzNVk3TQ?oc=5",
@@ -660,16 +670,6 @@
       "dateLabel": "15 Feb 2025",
       "lang": "en",
       "area": "Chendamangalam",
-      "thumb": ""
-    },
-    {
-      "title": "ഉത്സവം തിടമ്പേറ്റി; പൂരം പുരുഷാരമാക്കി ചെറായി",
-      "source": "Manorama Online",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTFByR2JfUkYtQVd6cXVwaE4waGM5SlRxTXBBZlJNWlVoTmZnclNLSlR1a0RIay1rVlVWWnNoWWhUUXAxQjdqRHExeWVEVVpOMzd0YXdpei1HQkNyUkYzMkExTVlBSXZYd3piZmFkWS1QQ0toelYwMThaRW1VQWpsUHJQbmdid0Y0aXREUV9VZEFtSkpReWJwSGtR?oc=5",
-      "published": "2025-02-13T08:00:00+00:00",
-      "dateLabel": "13 Feb 2025",
-      "lang": "ml",
-      "area": "Cherai",
       "thumb": ""
     }
   ]
