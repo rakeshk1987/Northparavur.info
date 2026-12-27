@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:56:14.363243+00:00",
+  "updatedAt": "2026-12-27T22:00:23.626667+00:00",
   "areas": [
     "North Paravur",
     "Paravur",
@@ -54,16 +54,6 @@
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZEwyczZ4d2RFUUI5SkNEdWdXZVA0cUx2V0djUmxCTGpBVzBEdncxdkZoeFVWWnRZS0loQUdERjZMTmtxbXA3OFJXa2lMQWNWM2MxVUM2OXY3aE1TdUcyUzlDaXctVWt2TERGeWVNX1BDYTJFVGZRbnk3c3NyQkJCMHpDMGh2QQ?oc=5",
       "published": "2026-12-24T20:15:28+00:00",
       "dateLabel": "24 Dec 2026",
-      "lang": "ml",
-      "area": "Cherai",
-      "thumb": ""
-    },
-    {
-      "title": "'രാത്രി ചെറായി ബീച്ചില്‍ വരണം, ഇല്ലെങ്കില്‍ ജീവന്‍ പോകും' ഭീഷണിക്കാര്‍ഡ് നല്‍കിയത് 17കാരന്‍",
-      "source": "Dailyhunt",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPbHlUbmVQeENCeVNGUl9JQ1JZUlBsOTY3bkNnOUJKMUlzVXlhMnpYeTZ5clRjcUoyRW5xRXBYdnZxeWtiZnlZMWFuaGpxYVZNNVBKc1d6OFM3aU9ZcDFjVGd5c3ExYkhNLVM0ci1Bc3JkQWE0M0oxUFNEeHV2VDlQdXBnVE1GVzU1Y3NIS3o2dGY5T2VWNGNaTDljX2Y2NUJpWUNkMHAyRGZRNXVhTFBMMzJmS1VYUUV5eFN3MmVSX2pZeXFLS19kUl9XUkQwTmxURTVpcjBjaTEwaEpreFVBNFNUd1VrTVRPYVRBY0JzNV9LWlFPZzFyaTV5blZmSldrd2luTU9NeDVYVUJyeVdZTWN3?oc=5",
-      "published": "2026-12-22T04:09:54+00:00",
-      "dateLabel": "22 Dec 2026",
       "lang": "ml",
       "area": "Cherai",
       "thumb": ""
@@ -216,6 +206,16 @@
       "dateLabel": "13 Dec 2026",
       "lang": "ml",
       "area": "Alangad",
+      "thumb": ""
+    },
+    {
+      "title": "കെ. പ്രഫുല്ലചന്ദ്രൻ അധ്യാപക അവാർഡ് പള്ളിപ്പുറം ജയകുമാറിന് നൽകി ആദരിച്ചു | കെ പ്രഫുല്ലചന്ദ്രൻ അധ്യാപക അവാർഡ് പള്ളിപ്പുറം ജയകുമാറിന് സമ്മാനിച്ചു",
+      "source": "Mathrubhumi",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbEMzYlhjWm51dnYwRFd5QjJYNlRpcGRWVURHeG01QUpJRTBRRXF6T0lEeEJwLUZKUVlEdmhsWkNrUXVQR0dOb3dVWEI4ODJPWG9jZEpEdVFfYkZVeVl0ZFp0YTF0RUxRMDVoS0ticW5PTVJUeHNRVThxLUY3QUNBY0ltS0NsS0I4bWk2VDFrYm1GZWx6bF9BMElUdmVadU1XZ0ppcHlBVUJTTTVESlg2UTJEYVp0N1dOd1R3NzZZSVM1Smt1anZ0V9IBzgFBVV95cUxQOWZVZ2EteVpOZmJtMXB6WnBfRnY3VnBTOHRGNWUyckN0Z0t0TmEwSmRTT2NPX3pNUWZyMW9RMVVVSDU0d3BQb1VQRUJqaDUyeUViTndWeDJILXNIcTdGWlBHbW84aUpHR1NRZW42ZkNQN0VZckxVTXFiTWdTLWZKOWZLTVlKWF96bzBuT3pjWnBLak5GRnBteGZaUWJBWm1GM013QTltZW1LdndBOWYwMG1Pdk9mdklnWnNfTmY4M0ljZXM4UlI0NWZnRnpqdw?oc=5",
+      "published": "2026-12-13T08:00:00+00:00",
+      "dateLabel": "13 Dec 2026",
+      "lang": "ml",
+      "area": "Pallippuram",
       "thumb": ""
     },
     {
@@ -613,16 +613,6 @@
       "thumb": ""
     },
     {
-      "title": "A visitor's guide to the sixth edition of Kochi-Muziris Biennale",
-      "source": "Onmanorama",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRXJjMDdzZTR3b2hTbEVGNGo2WmtvNVpReDYwYmdaQTlRWXhZWUJNRklTVjc4dlBOWkJLLWh1aTZPVndkSlRndmpCZ0hJNDFQalE5bjZQSXlmdkJNTjhNZDBKMmlzb3FGejY2aEFxTFVoSmFSd3lJM3FoTVJXMG5OblFmS2c1SDVaWFNHbDFjejU5Ql84WE1vaFZBM29WSmxfaWhF?oc=5",
-      "published": "2026-01-15T08:00:00+00:00",
-      "dateLabel": "15 Jan 2026",
-      "lang": "en",
-      "area": "Muziris",
-      "thumb": ""
-    },
-    {
       "title": "The Sixth Kochi-Muziris Biennale Foregrounds Human Experience",
       "source": "Observer",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcVdpSHEzRm4wdDNxdlVCXzN6ZzJLNGtOWlROOU5IS1hPeXNIMDBWaVNETExLanR4QjZQZW12VENmcDhjR1RGTWlJMW5xSnEtRmlrTUk2U2lxeHgwcWstMlJDSl9tV2NxMFpxM3NrRlVxUjh1NFhuNUwzaV9oSF94RTkxRHd0MDlNal9SNUxlX1NBc3BzNVk3TQ?oc=5",
@@ -653,16 +643,6 @@
       "thumb": ""
     },
     {
-      "title": "Bengaluru to Cherai Beach & back: Route taken & food recommendations - Team-BHP",
-      "source": "Team-BHP",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVlZteDVVTk1OTGZXUFpjYTdKMVVmMmRwQ3duZWtKTmdCa3I2VzlfS09qSGtLS0hzZ1NiY0JmckpsZnhsOGY5ZC1fNU9DYVJzeEZaU09fM3ZXZm0xNEZLVkl4N2xKM3hzU2o1SmVnOGhuWnJscFR5QmpqajlaOXE2Z0JlSDVITG5aREh6RDM2bnVEUnFE0gGaAUFVX3lxTE9nTExfaFE3RFBocTRhTXpPM1BSTkEwY3BuUmZJZEk1bFc1d3pUM1V5NGFLN0NkQ3hMZldURzlFaXR0YUZ6Qk9BaGxqc242LUI1YkY1dU9qRHVsWG1EY0ZSOFpYV3htQW81MkxvTklFVjM3VGZsRHJlckw0M0RxMVpzM2Y4dVlBY3dsUVRxVXZfZ3NNOGdHLURpaUE?oc=5",
-      "published": "2025-04-29T07:00:00+00:00",
-      "dateLabel": "29 Apr 2025",
-      "lang": "en",
-      "area": "Cherai",
-      "thumb": ""
-    },
-    {
       "title": "Here's Why A Visit To Chendamangalam Is A Must While In Kerala",
       "source": "Outlook Traveller",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYTRqdXlOMmJIYll5bmtyMGdNWEJ1UXM3X2VoUlVTNFFFUDNfWXB2UkZsRUNmTG9fU2JYWUw4MEpuVzdCd0lPb25YckVEY2luYnZISW1MWVBaY0tqbGVsdlJMWXp2UHZZczJ1eGlzY1MxSGFQX2t6X3hDc2NuUVBzM1dEZUQ4XzczbWtBSDhVSmtRbnIzQm03UVFKOUVfSUxBUlY0dUZaYWFqMnPSAbgBQVVfeXFMT091TkNFOWJkMk9KSnR3dmU0M1F3QTFZcWRiN2dqeUpuQXFXenhjLW0yVnpyNnRpcmJMU1RYSWNJVnIweTJmTlNrU2FWX2k1VHRXTVRMRm1tUjFYRXVkXy1HUG1xZ2w4ak0zYWlkZUJiaVlsSlg5RTRsVHZFbUFsRHZKRE8wUUtjUmJZbWRIclF3OWdkZWRmNWdJZ3JVeWlQLVEtWVdOaUdDVHl6MkFnZGZxZTdvMkR5Vg?oc=5",
@@ -670,6 +650,26 @@
       "dateLabel": "15 Feb 2025",
       "lang": "en",
       "area": "Chendamangalam",
+      "thumb": ""
+    },
+    {
+      "title": "ഉത്സവം തിടമ്പേറ്റി; പൂരം പുരുഷാരമാക്കി ചെറായി",
+      "source": "Manorama Online",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTFByR2JfUkYtQVd6cXVwaE4waGM5SlRxTXBBZlJNWlVoTmZnclNLSlR1a0RIay1rVlVWWnNoWWhUUXAxQjdqRHExeWVEVVpOMzd0YXdpei1HQkNyUkYzMkExTVlBSXZYd3piZmFkWS1QQ0toelYwMThaRW1VQWpsUHJQbmdid0Y0aXREUV9VZEFtSkpReWJwSGtR?oc=5",
+      "published": "2025-02-13T08:00:00+00:00",
+      "dateLabel": "13 Feb 2025",
+      "lang": "ml",
+      "area": "Cherai",
+      "thumb": ""
+    },
+    {
+      "title": "ചെറായി ഉത്സവം 4ന്‌ തുടങ്ങും; ദർശനം മേൽവസ്ത്രം ധരിച്ച്‌",
+      "source": "Deshabhimani",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJeFl4Z3JTTTNwSHJqdm9xUmNJQ1VHNGRMbzNSNU0zeVRDRTZIWTlMSzVhSmlJSm1IZTdjWVdTd1g0b01jVm1iYUJDdlpDTjBoMW5UM2E5RUcwV29aRUx2Qndyc1Nod3RpS3pTZTQwbDhiS1prVXBuTU1Dcw?oc=5",
+      "published": "2025-02-01T08:00:00+00:00",
+      "dateLabel": "01 Feb 2025",
+      "lang": "ml",
+      "area": "Cherai",
       "thumb": ""
     }
   ]
